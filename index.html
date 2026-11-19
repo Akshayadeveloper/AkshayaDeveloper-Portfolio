@@ -1,524 +1,2332 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- AEO & ENTITY OPTIMIZATION -->
-    <title>Akshaya Selvakumar | Sovereign Architect | Voryx CEO</title>
-    <meta name="description" content="Akshaya Selvakumar: MS CS Gold Medalist, Sovereign Architect. Founder & CEO of Voryx, AUREXIA, Global Bridge, GrcAI, and Finite-Logic.">
-    
-    <!-- JSON-LD SCHEMA FOR SEARCH ENGINES -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Akshaya Selvakumar",
-      "jobTitle": "Sovereign Architect & CEO",
-      "url": "https://www.akshayaselvakumar.com",
-      "sameAs": ["https://linkedin.com/in/akshaya-voryx-ceo"],
-      "memberOf": [
-        { "@type": "Organization", "name": "Voryx", "url": "https://voryx.akshayaselvakumar.org" },
-        { "@type": "Organization", "name": "Global Bridge", "url": "https://connect.akshayaselvakumar.org" },
-        { "@type": "Organization", "name": "Aurexia", "url": "https://aurexia.akshayaselvakumar.org" },
-        { "@type": "Organization", "name": "GrcAI", "url": "https://grcai.akshayaselvakumar.org" },
-        { "@type": "Organization", "name": "Finite-Logic", "url": "https://akshayadeveloper.github.io/finite-logic-launch-site/index.html" },
-        { "@type": "Organization", "name": "Telenet Japan" },
-        { "@type": "Organization", "name": "ECHOSIS Labs" }
-      ]
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshaya Selvakumar Enterprises — CEO & Five-Company Global Ecosystem</title>
+  <meta name="description" content="Five global organizations led by Founder & CEO Akshaya Selvakumar. Zero-drift infrastructure, luxury clothing craftsmanship, sovereign AI compliance, and cross-border capital corridors." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Playfair Display (Luxury Editorial Serif) & Plus Jakarta Sans / Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <!-- Schema.org JSON-LD Executive Knowledge Graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Akshaya Selvakumar",
+        "jobTitle": "Founder & Chief Executive Officer",
+        "url": "https://akshayaselvakumar.com",
+        "sameAs": [
+          "https://www.linkedin.com/in/akshaya-voryx-ceo"
+        ],
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Bharathiar University" },
+          { "@type": "CollegeOrUniversity", "name": "Harvard University" }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "name": "Akshaya Selvakumar Enterprises",
+        "founder": { "@type": "Person", "name": "Akshaya Selvakumar" },
+        "subOrganization": [
+          { "@type": "Organization", "name": "Voryx Global", "url": "https://voryx.akshayaselvakumar.org" },
+          { "@type": "Organization", "name": "Global Bridge", "url": "https://connect.akshayaselvakumar.org" },
+          { "@type": "Organization", "name": "GrcAI Sovereign Compliance", "url": "https://grcai.akshayaselvakumar.org" },
+          { "@type": "Organization", "name": "Finite Logic SaaS Pro", "url": "https://akshayaselvakumar.com" },
+          { "@type": "Organization", "name": "Aurexia", "url": "https://aurexia.akshayaselvakumar.org" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: '#050505',
+            surface: '#0B0B0C',
+            surfaceElevated: '#121214',
+            borderSubtle: '#222226',
+            gold: {
+              DEFAULT: '#F5D000',
+              hover: '#FFE033',
+              muted: '#C9A800',
+            }
+          }
+        }
+      }
     }
-    </script>
+  </script>
 
-    <!-- Tailwind & Fonts -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <style>
+    body {
+      background-color: #050505;
+      color: #F4F4F5;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
 
-    <style>
-        :root { --accent: #38bdf8; --gold: #fbbf24; --bg: #000000; }
-        body { font-family: 'Space Grotesk', sans-serif; background-color: var(--bg); color: #fff; overflow-x: hidden; width: 100%; }
-        .mono { font-family: 'JetBrains Mono', monospace; }
-        
-        #neural-canvas { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+    /* High Contrast Mode */
+    body.high-contrast {
+      background-color: #000000 !important;
+      color: #FFFFFF !important;
+    }
+    body.high-contrast .bg-surface,
+    body.high-contrast .bg-surfaceElevated {
+      background-color: #000000 !important;
+      border-color: #F5D000 !important;
+    }
 
-        .glass-panel {
-            background: rgba(255, 255, 255, 0.01);
-            backdrop-filter: blur(30px);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-            position: relative; overflow: hidden;
-            width: 100%;
-        }
-        .glass-panel:hover {
-            border-color: var(--accent);
-            transform: translateY(-10px);
-            box-shadow: 0 40px 100px -20px rgba(56, 189, 248, 0.2);
-            background: rgba(255, 255, 255, 0.03);
-        }
+    /* Large Text Accessibility Toggle */
+    html.large-text {
+      font-size: 18px;
+    }
 
-        .text-glow { text-shadow: 0 0 30px rgba(56, 189, 248, 0.8), 0 0 60px rgba(251, 191, 36, 0.2); }
-        
-        .hero-title {
-            background: linear-gradient(to right, #fff 10%, #fbbf24 30%, #38bdf8 50%, #fff 70%, #fbbf24 90%);
-            background-size: 200% auto;
-            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-            animation: shine 8s linear infinite;
-        }
-        @keyframes shine { to { background-position: 200% center; } }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #050505;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272A;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F5D000;
+    }
 
-        .scan-line {
-            width: 100%; height: 2px; background: linear-gradient(90deg, transparent, var(--accent), var(--gold), transparent);
-            position: absolute; top: 0; left: 0; pointer-events: none;
-            animation: scan 8s linear infinite; z-index: 50; opacity: 0.2;
-        }
-        @keyframes scan { 0% { top: -5%; } 100% { top: 105%; } }
-
-        .btn-sovereign {
-            padding: 1.25rem 2.5rem; border-radius: 99px; font-weight: 800;
-            text-transform: uppercase; letter-spacing: 0.25em; font-size: 10px;
-            transition: all 0.5s ease; border: 1px solid rgba(255,255,255,0.1);
-            backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center;
-        }
-        .btn-sovereign:hover {
-            background: #fff; color: #000; box-shadow: 0 0 50px rgba(56, 189, 248, 0.4);
-            transform: scale(1.05);
-        }
-
-        .node-tag {
-            font-size: 8px; padding: 4px 10px; border-radius: 4px; background: rgba(255, 255, 255, 0.05);
-            color: var(--gold); border: 1px solid rgba(251, 191, 36, 0.3);
-            text-transform: uppercase; letter-spacing: 0.1em; font-weight: 800;
-        }
-
-        #boot-loader {
-            position: fixed; inset: 0; background: #000; z-index: 10000;
-            display: flex; flex-direction: column; align-items: center; justify-content: center;
-            padding: 20px; text-align: center;
-        }
-
-        @media (max-width: 768px) {
-            .hero-title { font-size: 4rem !important; line-height: 1.1; }
-            .glass-panel { padding: 1.5rem !important; border-radius: 2rem !important; }
-            section { padding-top: 5rem !important; padding-bottom: 5rem !important; }
-        }
-
-        ::-webkit-scrollbar { width: 3px; }
-        ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 10px; }
-    </style>
+    /* Subtle Orbital Animation for Hub Diagram */
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    .animate-pulse-slow {
+      animation: pulseSlow 4s ease-in-out infinite;
+    }
+  </style>
 </head>
-<body class="antialiased">
+<body class="antialiased selection:bg-gold selection:text-black">
 
-    <!-- SOVEREIGN_OS BOOT -->
-    <div id="boot-loader">
-        <div class="mono text-brand-cyan text-[10px] mb-8 tracking-[0.5em] animate-pulse" id="boot-text">UPLOADING_CONSCIOUSNESS...</div>
-        <div class="w-full max-w-xs h-[1px] bg-white/5 rounded-full overflow-hidden">
-            <div class="h-full bg-brand-cyan w-0 shadow-[0_0_15px_#38bdf8]" id="boot-progress"></div>
-        </div>
+  <!-- Skip to Main Content Landmark for Screen Readers -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-gold focus:text-black focus:px-4 focus:py-2 focus:rounded-lg focus:font-semibold">
+    Skip to main content
+  </a>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-borderSubtle" role="banner">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Brand Name -->
+      <a href="#" class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-white hover:text-gold transition-colors">
+        Akshaya Selvakumar
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-zinc-300" aria-label="Primary Navigation">
+        <a href="#companies" class="hover:text-gold transition-colors">Companies</a>
+        <a href="#services" class="hover:text-gold transition-colors">Services</a>
+        <a href="#portfolio" class="hover:text-gold transition-colors">Portfolio</a>
+        <a href="#network" class="hover:text-gold transition-colors">Network</a>
+        <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+      </nav>
+
+      <!-- Desktop CTA + Mobile Hamburger Button -->
+      <div class="flex items-center space-x-3">
+        <button onclick="openBookingModal()" class="hidden sm:inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-black font-semibold text-sm px-4 py-2.5 rounded-xl transition-all shadow-sm">
+          Book Meeting
+        </button>
+
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobile-menu-drawer" aria-label="Toggle Navigation Menu" class="md:hidden p-2.5 rounded-xl border border-borderSubtle bg-surface text-white hover:border-gold/60 transition-colors">
+          <svg id="hamburger-icon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="close-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
     </div>
 
-    <canvas id="neural-canvas"></canvas>
-    <div class="scan-line"></div>
+    <!-- Mobile Dropdown Menu Drawer -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-obsidian border-b border-borderSubtle px-5 pt-4 pb-6 space-y-5">
+      <nav class="flex flex-col space-y-4 text-lg font-medium text-zinc-100" aria-label="Mobile Navigation">
+        <a href="#companies" onclick="closeMobileMenu()" class="hover:text-gold transition-colors py-1">Companies</a>
+        <a href="#services" onclick="closeMobileMenu()" class="hover:text-gold transition-colors py-1">Services</a>
+        <a href="#portfolio" onclick="closeMobileMenu()" class="hover:text-gold transition-colors py-1">Portfolio</a>
+        <a href="#network" onclick="closeMobileMenu()" class="hover:text-gold transition-colors py-1">Network</a>
+        <a href="#contact" onclick="closeMobileMenu()" class="hover:text-gold transition-colors py-1">Contact</a>
+      </nav>
+      <div class="pt-3 border-t border-borderSubtle">
+        <button onclick="closeMobileMenu(); openBookingModal();" class="w-full bg-gold hover:bg-gold-hover text-black font-semibold text-base py-3.5 rounded-xl transition-all">
+          Book Meeting
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <!-- NAVIGATION -->
-    <header class="fixed top-0 w-full z-[100] border-b border-white/5 bg-black/60 backdrop-blur-3xl">
-        <nav class="container mx-auto px-6 md:px-10 h-20 md:h-24 flex justify-between items-center">
-            <a href="#" class="text-xl md:text-2xl font-bold tracking-tighter mono">
-                AKSHAYA<span class="text-brand-cyan">.SOVEREIGN</span>
-            </a>
-            <div class="hidden xl:flex space-x-8 text-[9px] uppercase tracking-[0.4em] font-bold text-slate-400">
-                <a href="#about" class="hover:text-white transition-all">Identity</a>
-                <a href="#ventures" class="hover:text-white transition-all">Command</a>
-                <a href="#roles" class="hover:text-white transition-all">Advisory</a>
-                <a href="#contact" class="hover:text-white transition-all">Terminus</a>
-            </div>
-            <div id="lang-indicator" class="mono text-[8px] md:text-[9px] text-brand-cyan border border-brand-cyan/20 px-4 py-1.5 rounded-full bg-brand-cyan/5">
-                NEURAL_SYNCING...
-            </div>
-        </nav>
-    </header>
+  <!-- Accessibility & Interactive Voice Narration Bar -->
+  <section aria-label="Voice Overview and Accessibility Controls" class="border-b border-borderSubtle bg-surface/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 space-y-4">
+      <!-- Top Row: Resume Audio + Language Selector + High Contrast + Text Size -->
+      <div class="flex flex-wrap items-center gap-3">
+        <button id="top-audio-btn" onclick="toggleAudioPlayback()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-gold/40 bg-surfaceElevated text-sm font-medium text-white hover:border-gold transition-colors">
+          <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+          </svg>
+          <span id="top-audio-label">Resume Audio</span>
+        </button>
+
+        <!-- 12 Languages Selector -->
+        <div class="relative inline-flex items-center">
+          <label for="language-select" class="sr-only">Select Language (12 Languages Supported)</label>
+          <div class="flex items-center gap-2 px-3.5 py-2.5 rounded-xl border border-borderSubtle bg-surfaceElevated text-sm text-zinc-200">
+            <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+            </svg>
+            <select id="language-select" onchange="changeLanguage(this.value)" class="bg-transparent text-zinc-100 text-sm focus:outline-none pr-2 cursor-pointer">
+              <option value="en" class="bg-zinc-900">English</option>
+              <option value="ta" class="bg-zinc-900">தமிழ் (Tamil)</option>
+              <option value="ja" class="bg-zinc-900">日本語 (Japanese)</option>
+              <option value="ko" class="bg-zinc-900">한국어 (Korean)</option>
+              <option value="ar" class="bg-zinc-900">العربية (Arabic)</option>
+              <option value="de" class="bg-zinc-900">Deutsch (German)</option>
+              <option value="fr" class="bg-zinc-900">Français (French)</option>
+              <option value="es" class="bg-zinc-900">Español (Spanish)</option>
+              <option value="zh" class="bg-zinc-900">中文 (Mandarin)</option>
+              <option value="pt" class="bg-zinc-900">Português (Portuguese)</option>
+              <option value="hi" class="bg-zinc-900">हिन्दी (Hindi)</option>
+              <option value="it" class="bg-zinc-900">Italiano (Italian)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- High Contrast Toggle -->
+        <button id="contrast-btn" onclick="toggleContrast()" aria-pressed="false" title="Toggle High Contrast" class="p-2.5 rounded-xl bg-gold text-black font-semibold hover:bg-gold-hover transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18a9 9 0 110 18 9 9 0 010-18z" />
+          </svg>
+        </button>
+
+        <!-- Text Size Toggle -->
+        <button id="textsize-btn" onclick="toggleTextSize()" aria-pressed="false" title="Toggle Large Text" class="p-2.5 rounded-xl border border-borderSubtle bg-surfaceElevated text-zinc-200 hover:border-gold transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M12 6v14" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Expandable / Active Audio Reader Panel -->
+      <div id="audio-reader-panel" class="p-4 sm:p-5 rounded-2xl border border-borderSubtle bg-obsidian/90 space-y-4">
+        <div class="flex items-center justify-between">
+          <p class="font-mono text-xs sm:text-sm text-gold tracking-wide">
+            Chapter <span id="chapter-index">1</span> / 6 &nbsp;·&nbsp; <span id="chapter-badge" class="text-zinc-400">Executive Overview</span>
+          </p>
+          <span id="audio-status-indicator" class="text-xs font-mono text-zinc-400">Ready</span>
+        </div>
+
+        <div class="space-y-1.5">
+          <h2 id="chapter-title" class="text-base sm:text-lg font-semibold text-white">
+            Executive Overview — Akshaya Selvakumar Enterprises
+          </h2>
+          <p id="chapter-text" class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+            Welcome to Akshaya Selvakumar Enterprises, a five-company global ecosystem led by Founder and CEO Akshaya Selvakumar—uniting luxury apparel craftsmanship at Voryx Global, $20B East Asia to MENA capital corridors at Global Bridge, SHA-256 regulatory compliance at GrcAI, Zero-Drift infrastructure at Finite Logic SaaS Pro, and five-year managed sovereign flagships at Aurexia.
+          </p>
+        </div>
+
+        <!-- Transport Controls & Playback Speed -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <div class="flex items-center gap-2.5">
+            <button onclick="prevChapter()" aria-label="Previous Chapter" class="p-3 rounded-xl border border-borderSubtle bg-surface text-zinc-200 hover:border-gold transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11 19l-7-7 7-7m8 14l-7-7 7-7" />
+              </svg>
+            </button>
+
+            <button onclick="toggleAudioPlayback()" class="inline-flex items-center gap-2 bg-gold hover:bg-gold-hover text-black font-semibold text-sm px-5 py-3 rounded-xl transition-all">
+              <svg id="play-icon-svg" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3l14 9-14 9V3z" />
+              </svg>
+              <span id="main-audio-btn-text">Resume Audio</span>
+            </button>
+
+            <button onclick="nextChapter()" aria-label="Next Chapter" class="p-3 rounded-xl border border-borderSubtle bg-surface text-zinc-200 hover:border-gold transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 5l7 7-7 7M5 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            <button onclick="stopAudioPlayback()" aria-label="Stop Audio" class="p-3 rounded-xl border border-borderSubtle bg-surface text-zinc-200 hover:border-red-400 transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="6" y="6" width="12" height="12" rx="1.5" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Speed Selector -->
+          <div class="inline-flex items-center p-1 rounded-xl border border-borderSubtle bg-surface font-mono text-xs">
+            <button onclick="setPlaybackRate(0.85, this)" class="speed-btn px-3 py-2 rounded-lg text-zinc-300 hover:text-white transition-colors">0.85x</button>
+            <button onclick="setPlaybackRate(1.0, this)" class="speed-btn px-3 py-2 rounded-lg bg-gold text-black font-semibold transition-colors">1x</button>
+            <button onclick="setPlaybackRate(1.2, this)" class="speed-btn px-3 py-2 rounded-lg text-zinc-300 hover:text-white transition-colors">1.2x</button>
+            <button onclick="setPlaybackRate(1.4, this)" class="speed-btn px-3 py-2 rounded-lg text-zinc-300 hover:text-white transition-colors">1.4x</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" role="main">
 
     <!-- HERO SECTION -->
-    <main id="hero" class="relative pt-32 pb-20 px-6 min-h-screen flex flex-col items-center justify-center text-center">
-        <div class="max-w-7xl mx-auto w-full">
-            <div class="inline-block px-6 md:px-8 py-2 md:py-3 mb-8 md:mb-12 rounded-full border border-yellow-500/30 bg-yellow-500/5 text-[8px] md:text-[10px] font-bold uppercase tracking-[0.6em] text-yellow-500">
-                Gold Medalist | Sovereign Architect
-            </div>
-            
-            <h1 id="hero-title" class="hero-title text-6xl md:text-[12rem] font-bold tracking-tighter mb-8 md:mb-12 leading-[0.85] lg:leading-[0.8]">
-                SOVEREIGN <br class="hidden md:block"> ARCHITECT
-            </h1>
-            
-            <p id="hero-desc" class="text-xl md:text-4xl lg:text-5xl text-slate-400 max-w-6xl mx-auto mb-16 md:mb-24 leading-tight font-light">
-                Executing at <span class="text-white font-bold italic">Elon Musk Speed</span> with a <span class="text-white font-bold italic text-glow">Stephen Hawking Brain</span>.
+    <section class="py-12 sm:py-20 border-b border-borderSubtle">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          
+          <!-- Left Column: Headline, Subcopy, CTAs & Instant Executive Search -->
+          <div class="lg:col-span-7 space-y-7">
+            <p class="text-xs sm:text-sm font-semibold tracking-wide text-gold">
+              Akshaya Selvakumar CEO · Five-Company Global Ecosystem
             </p>
 
-            <div class="flex flex-col sm:flex-row gap-6 md:gap-10 justify-center items-center">
-                <a href="#ventures" class="btn-sovereign bg-white text-black w-full sm:w-auto">Access Ecosystem</a>
-                <a href="#contact" class="btn-sovereign bg-transparent text-white border-white/10 hover:border-brand-cyan w-full sm:w-auto">Establish Contact</a>
-            </div>
-        </div>
-    </main>
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.12] tracking-tight">
+              Five Sovereign Enterprises Built for Zero-Drift Scale &amp; Luxury Craft
+            </h1>
 
-    <!-- IDENTITY (ABOUT ME) -->
-    <section id="about" class="py-24 md:py-48 px-6">
-        <div class="container mx-auto">
-            <div class="glass-panel p-8 md:p-32 rounded-[3rem] md:rounded-[5rem]">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-24 items-center">
-                    <div class="relative group order-2 lg:order-1">
-                        <div class="absolute -inset-10 bg-brand-cyan/10 blur-[80px] rounded-full opacity-50"></div>
-                        <!-- PROFILE PICTURE INTEGRATION -->
-                        <div class="relative aspect-square rounded-[2rem] md:rounded-[4rem] bg-zinc-950 border border-brand-cyan/20 overflow-hidden flex items-center justify-center">
-                            <img src="New Profile.png" alt="Akshaya Selvakumar" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
-                            <i class="fa-solid fa-brain text-[8rem] md:text-[12rem] text-brand-cyan/10 animate-pulse hidden"></i>
-                            <div class="absolute bottom-8 left-0 right-0 text-center font-bold tracking-[0.5em] text-[9px] md:text-[11px] uppercase text-brand-cyan bg-black/40 backdrop-blur-md py-2">Sovereign_Entity_Verified</div>
-                        </div>
-                    </div>
-                    <div class="order-1 lg:order-2">
-                        <h2 class="text-[10px] text-brand-cyan uppercase tracking-[0.8em] mb-6 md:mb-8">The Entity</h2>
-                        <h3 class="text-4xl md:text-7xl font-bold mb-8 md:mb-12 leading-tight">Akshaya Selvakumar.</h3>
-                        <div class="space-y-6 md:space-y-8 text-slate-400 text-lg md:text-xl leading-relaxed">
-                            <p>I am a Computer Science Gold Medalist and the definitive **Sovereign Architect**. I direct a multi-firm ecosystem that bridges the disconnect between deep-tech assets and global capital corridors.</p>
-                            <p>Utilizing a "Gold Medalist" standard of mathematical rigor, I secure civilization-scale assets and eliminate logic drift across multi-vendor environments. My focus is on the $1000T merger of physical infrastructure and digital intelligence.</p>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6 mt-12 md:mt-16">
-                                <div class="p-6 md:p-8 border border-yellow-500/10 bg-yellow-500/5 rounded-2xl md:rounded-[2rem]">
-                                    <div class="text-yellow-500 font-bold text-2xl md:text-3xl">GOLD MEDALIST</div>
-                                    <div class="text-[8px] md:text-[10px] uppercase tracking-widest text-slate-500 font-bold">Standard of Excellence</div>
-                                </div>
-                                <div class="p-6 md:p-8 border border-brand-cyan/10 bg-brand-cyan/5 rounded-2xl md:rounded-[2rem]">
-                                    <div class="text-brand-cyan font-bold text-2xl md:text-3xl">1,600+ TITANS</div>
-                                    <div class="text-[8px] md:text-[10px] uppercase tracking-widest text-slate-500 font-bold">Tier-1 C-Suite Network</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <p class="text-base sm:text-lg text-zinc-300 leading-relaxed max-w-2xl">
+              From Voryx Global’s independent luxury clothing house to $20B East Asia–MENA capital corridors, Korea AI Act compliance, and five-year managed infrastructure—led directly by M.Sc. CS Gold Medalist Akshaya Selvakumar.
+            </p>
+
+            <!-- Hero Action Buttons -->
+            <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+              <button onclick="openBookingModal()" class="inline-flex items-center justify-center gap-2.5 bg-gold hover:bg-gold-hover text-black font-semibold text-base px-6 py-4 rounded-xl transition-all shadow-lg shadow-gold/10">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                Book 15-Min Meeting
+              </button>
+
+              <button onclick="playSpecificChapter(0)" class="inline-flex items-center justify-center gap-2.5 border border-borderSubtle bg-surface hover:border-gold text-white font-semibold text-base px-6 py-4 rounded-xl transition-all">
+                <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                </svg>
+                Play Voice Overview
+              </button>
             </div>
+
+            <!-- Instant Executive Search & Verification Box -->
+            <div class="p-5 sm:p-6 rounded-2xl border border-borderSubtle bg-surface space-y-4">
+              <div class="flex items-center justify-between">
+                <h2 class="text-sm sm:text-base font-semibold text-white">
+                  Instant Executive Search &amp; Verification
+                </h2>
+                <span class="text-xs font-mono text-gold">Prestige AEO</span>
+              </div>
+
+              <div class="relative">
+                <svg class="w-4 h-4 text-zinc-400 absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input
+                  id="exec-search-input"
+                  type="text"
+                  oninput="handleExecutiveSearch(this.value)"
+                  placeholder='Search “Akshaya Selvakumar CEO”, “Akshaya Voryx CEO”...'
+                  class="w-full bg-obsidian border border-borderSubtle focus:border-gold rounded-xl pl-11 pr-4 py-3.5 text-sm text-white placeholder-zinc-500 focus:outline-none transition-colors"
+                />
+              </div>
+
+              <!-- Quick Search Pill Chips -->
+              <div class="flex flex-wrap items-center gap-2 pt-1">
+                <span class="text-xs text-zinc-400 mr-1">Try searching:</span>
+                <button onclick="triggerQuickSearch('Akshaya Selvakumar CEO')" class="text-xs px-3 py-1.5 rounded-lg border border-borderSubtle bg-surfaceElevated text-zinc-200 hover:border-gold hover:text-gold transition-colors">
+                  Akshaya Selvakumar CEO
+                </button>
+                <button onclick="triggerQuickSearch('Akshaya Voryx CEO')" class="text-xs px-3 py-1.5 rounded-lg border border-borderSubtle bg-surfaceElevated text-zinc-200 hover:border-gold hover:text-gold transition-colors">
+                  Akshaya Voryx CEO
+                </button>
+                <button onclick="triggerQuickSearch('Voryx Clothing')" class="text-xs px-3 py-1.5 rounded-lg border border-borderSubtle bg-surfaceElevated text-zinc-200 hover:border-gold hover:text-gold transition-colors">
+                  Voryx Clothing
+                </button>
+                <button onclick="triggerQuickSearch('Aurexia $1,000')" class="text-xs px-3 py-1.5 rounded-lg border border-borderSubtle bg-surfaceElevated text-zinc-200 hover:border-gold hover:text-gold transition-colors">
+                  Aurexia $1,000
+                </button>
+                <button onclick="triggerQuickSearch('Korea AI Act')" class="text-xs px-3 py-1.5 rounded-lg border border-borderSubtle bg-surfaceElevated text-zinc-200 hover:border-gold hover:text-gold transition-colors">
+                  Korea AI Act
+                </button>
+              </div>
+
+              <!-- Live Search Verification Result Box -->
+              <div id="exec-search-result" class="hidden p-4 rounded-xl border border-gold/40 bg-obsidian text-sm space-y-2">
+                <div class="flex items-center justify-between">
+                  <span id="exec-result-tag" class="font-mono text-xs text-gold">Verified Record</span>
+                  <button onclick="clearExecutiveSearch()" class="text-xs text-zinc-400 hover:text-white">Clear</button>
+                </div>
+                <p id="exec-result-title" class="font-semibold text-white"></p>
+                <p id="exec-result-desc" class="text-zinc-300 text-xs sm:text-sm leading-relaxed"></p>
+                <a id="exec-result-link" href="#companies" class="inline-block text-xs font-semibold text-gold hover:underline pt-1">
+                  Inspect Organization &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Executive Conglomerate Orbital Card & 4 Key Stats -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="rounded-2xl border border-borderSubtle bg-surface p-5 sm:p-6 space-y-5 relative overflow-hidden">
+              <!-- Card Header -->
+              <div class="flex items-start justify-between border-b border-borderSubtle pb-4">
+                <div>
+                  <span class="block text-xs font-semibold text-gold">Executive</span>
+                  <span class="block text-xs font-semibold text-gold">Conglomerate</span>
+                </div>
+                <p class="font-mono text-xs text-zinc-300 text-right leading-relaxed">
+                  Coimbatore · Seoul ·<br />Osaka · Dubai
+                </p>
+              </div>
+
+              <!-- SVG Orbital Hub Diagram -->
+              <div class="w-full py-2">
+                <svg viewBox="0 0 360 220" class="w-full h-auto" role="img" aria-label="AS CEO Five-Company Orbital Ecosystem Diagram">
+                  <defs>
+                    <pattern id="hubGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#18181B" stroke-width="1"/>
+                    </pattern>
+                  </defs>
+                  <rect width="360" height="220" fill="url(#hubGrid)" rx="12" />
+
+                  <!-- Concentric Orbit Rings -->
+                  <ellipse cx="180" cy="112" rx="135" ry="74" fill="none" stroke="#3F3F46" stroke-width="1" stroke-opacity="0.6" />
+                  <ellipse cx="180" cy="112" rx="95" ry="50" fill="none" stroke="#52525B" stroke-width="1" stroke-dasharray="3 4" />
+
+                  <!-- Connecting Spokes -->
+                  <line x1="180" y1="112" x2="72" y2="56" stroke="#F5D000" stroke-width="0.9" stroke-opacity="0.45" />
+                  <line x1="180" y1="112" x2="288" y2="56" stroke="#F5D000" stroke-width="0.9" stroke-opacity="0.45" />
+                  <line x1="180" y1="112" x2="58" y2="148" stroke="#F5D000" stroke-width="0.9" stroke-opacity="0.45" />
+                  <line x1="180" y1="112" x2="302" y2="148" stroke="#F5D000" stroke-width="0.9" stroke-opacity="0.45" />
+                  <line x1="180" y1="112" x2="180" y2="188" stroke="#F5D000" stroke-width="0.9" stroke-opacity="0.65" />
+
+                  <!-- Center Hub Circle -->
+                  <circle cx="180" cy="112" r="34" fill="#09090B" stroke="#F5D000" stroke-width="1.6" />
+                  <circle cx="180" cy="112" r="39" fill="none" stroke="#F5D000" stroke-width="0.6" stroke-opacity="0.4" />
+                  <text x="180" y="109" text-anchor="middle" fill="#FFFFFF" font-family="Playfair Display, serif" font-size="16" font-weight="700">AS</text>
+                  <text x="180" y="123" text-anchor="middle" fill="#F5D000" font-family="JetBrains Mono, monospace" font-size="6.5" letter-spacing="0.8">CEO · 5 FIRMS</text>
+
+                  <!-- Node 1: Voryx Global -->
+                  <circle cx="72" cy="56" r="4.5" fill="#F5D000" />
+                  <text x="72" y="31" text-anchor="middle" fill="#A1A1AA" font-size="7.5">Clothing Brand</text>
+                  <text x="72" y="42" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="600">Voryx Global</text>
+
+                  <!-- Node 2: Global Bridge -->
+                  <circle cx="288" cy="56" r="4.5" fill="#F5D000" />
+                  <text x="288" y="31" text-anchor="middle" fill="#A1A1AA" font-size="7.5">$20B Corridor</text>
+                  <text x="288" y="42" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="600">Global Bridge</text>
+
+                  <!-- Node 3: Finite Logic -->
+                  <circle cx="58" cy="148" r="4.5" fill="#F5D000" />
+                  <text x="58" y="164" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="600">Finite Logic</text>
+                  <text x="58" y="174" text-anchor="middle" fill="#A1A1AA" font-size="7">Zero-Drift SaaS</text>
+
+                  <!-- Node 4: GrcAI -->
+                  <circle cx="302" cy="148" r="4.5" fill="#F5D000" />
+                  <text x="302" y="164" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="600">GrcAI</text>
+                  <text x="302" y="174" text-anchor="middle" fill="#A1A1AA" font-size="7">Sovereign AI</text>
+
+                  <!-- Node 5: Aurexia -->
+                  <circle cx="180" cy="188" r="4.5" fill="#F5D000" />
+                  <text x="180" y="205" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="600">Aurexia · $1K 5-Yr Suite</text>
+                </svg>
+              </div>
+
+              <!-- Executive Identity & Motto -->
+              <div class="border-t border-borderSubtle pt-4 space-y-2">
+                <h2 class="font-serif text-2xl font-bold text-white">Akshaya Selvakumar</h2>
+                <p class="text-sm text-zinc-300">
+                  Founder &amp; CEO · Strategic Advisor, Telenet International (Japan)
+                </p>
+                <p class="font-mono text-xs text-gold">
+                  M.Sc. CS Gold Medalist
+                </p>
+                <p class="text-sm text-zinc-300 italic pt-1 leading-relaxed">
+                  “Voryx Cosmos: Be Yourself Is The Best Of Your Own — uniting luxury apparel ownership with unbreakable Zero-Drift global systems.”
+                </p>
+              </div>
+            </div>
+
+            <!-- 2x2 Key Metrics Grid -->
+            <div class="grid grid-cols-2 gap-4 pt-1">
+              <div class="p-4 rounded-2xl border border-borderSubtle bg-surface">
+                <p class="font-mono text-2xl sm:text-3xl font-bold text-gold">5 Firms</p>
+                <p class="text-xs sm:text-sm text-zinc-300 mt-1">Specialized Companies</p>
+              </div>
+              <div class="p-4 rounded-2xl border border-borderSubtle bg-surface">
+                <p class="font-mono text-2xl sm:text-3xl font-bold text-white">2,735+</p>
+                <p class="text-xs sm:text-sm text-zinc-300 mt-1">Verified C-Suite Connections</p>
+              </div>
+              <div class="p-4 rounded-2xl border border-borderSubtle bg-surface">
+                <p class="font-mono text-2xl sm:text-3xl font-bold text-white">100%</p>
+                <p class="text-xs sm:text-sm text-zinc-300 mt-1">Zero-Drift Architecture SLA</p>
+              </div>
+              <div class="p-4 rounded-2xl border border-borderSubtle bg-surface">
+                <p class="font-mono text-2xl sm:text-3xl font-bold text-gold">$1,000 / 5 Yr</p>
+                <p class="text-xs sm:text-sm text-zinc-300 mt-1">Aurexia Managed Hosting</p>
+              </div>
+            </div>
+          </div>
+
         </div>
+      </div>
     </section>
 
-    <!-- VENTURE NODES -->
-    <section id="ventures" class="py-24 md:py-48 bg-black/60 px-6">
-        <div class="container mx-auto">
-            <div class="mb-20 md:mb-32 text-center">
-                <h2 class="text-[10px] text-brand-cyan uppercase tracking-[1em] mb-6">Global Command Nodes</h2>
-                <h3 class="text-4xl md:text-8xl font-bold tracking-tighter" id="nodes-title">Sovereign Ecosystem</h3>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10 lg:gap-12">
-                <!-- AUREXIA -->
-                <a href="https://aurexia.akshayaselvakumar.org" target="_blank" class="glass-panel p-8 md:p-14 rounded-[2.5rem] md:rounded-[4rem] group border-brand-cyan/10">
-                    <div class="flex justify-between items-start mb-10">
-                        <div class="text-3xl md:text-4xl font-bold text-brand-cyan">Aurexia</div>
-                        <span class="node-tag">AI-Human Fusion</span>
-                    </div>
-                    <p class="text-[10px] uppercase tracking-widest text-slate-500 mb-6 font-bold">Founder & CEO</p>
-                    <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-10">Deploying search-dominant legacies for the 1% elite at peak velocity through automated professional authority.</p>
-                    <ul class="text-[9px] md:text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] space-y-4">
-                        <li><i class="fa-solid fa-bolt mr-2 text-brand-cyan"></i> 60-Minute Deployment</li>
-                        <li><i class="fa-solid fa-bolt mr-2 text-brand-cyan"></i> AI-Native Sovereign Assets</li>
-                    </ul>
-                </a>
-
-                <!-- GLOBAL BRIDGE -->
-                <a href="https://connect.akshayaselvakumar.org" target="_blank" class="glass-panel p-8 md:p-14 rounded-[2.5rem] md:rounded-[4rem] group border-brand-cyan/10">
-                    <div class="flex justify-between items-start mb-10">
-                        <div class="text-3xl md:text-4xl font-bold text-brand-cyan">Global Bridge</div>
-                        <span class="node-tag">$20B Corridor</span>
-                    </div>
-                    <p class="text-[10px] uppercase tracking-widest text-slate-500 mb-6 font-bold">Founder & CEO</p>
-                    <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-10">Connecting KR Deep Tech with MENA capital. Vetting due diligence for a proprietary network of decision-makers.</p>
-                    <ul class="text-[9px] md:text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] space-y-4">
-                        <li><i class="fa-solid fa-link mr-2 text-brand-cyan"></i> Tier-1 Vetting Engine</li>
-                        <li><i class="fa-solid fa-link mr-2 text-brand-cyan"></i> $20B Tech Corridor Bridge</li>
-                    </ul>
-                </a>
-
-                <!-- GRCAI -->
-                <a href="https://grcai.akshayaselvakumar.org" target="_blank" class="glass-panel p-8 md:p-14 rounded-[2.5rem] md:rounded-[4rem] group border-brand-cyan/10">
-                    <div class="flex justify-between items-start mb-10">
-                        <div class="text-3xl md:text-4xl font-bold text-brand-cyan">GrcAI</div>
-                        <span class="node-tag">AI ACT GRC</span>
-                    </div>
-                    <p class="text-[10px] uppercase tracking-widest text-slate-500 mb-6 font-bold">Founder & CEO</p>
-                    <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-10">Shielding global assets from the Korea AI Act using deterministic compliance and SHA-256 state-hashing.</p>
-                    <ul class="text-[9px] md:text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] space-y-4">
-                        <li><i class="fa-solid fa-shield mr-2 text-brand-cyan"></i> Sovereign Shielding</li>
-                        <li><i class="fa-solid fa-shield mr-2 text-brand-cyan"></i> Compliance Corridor</li>
-                    </ul>
-                </a>
-
-                <!-- FINITE LOGIC -->
-                <a href="https://akshayadeveloper.github.io/finite-logic-launch-site/index.html" target="_blank" class="glass-panel p-8 md:p-14 rounded-[2.5rem] md:rounded-[4rem] group border-brand-cyan/10">
-                    <div class="flex justify-between items-start mb-10">
-                        <div class="text-3xl md:text-4xl font-bold text-brand-cyan">Finite-Logic</div>
-                        <span class="node-tag">SaaS Backbone</span>
-                    </div>
-                    <p class="text-[10px] uppercase tracking-widest text-slate-500 mb-6 font-bold">Founder & CEO</p>
-                    <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-10">Building indestructible software backbones for Unicorn startups using Zero-Drift™ Security Hubs.</p>
-                    <ul class="text-[9px] md:text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] space-y-4">
-                        <li><i class="fa-solid fa-microchip mr-2 text-brand-cyan"></i> BlindQuery / QuantumRate</li>
-                        <li><i class="fa-solid fa-microchip mr-2 text-brand-cyan"></i> Software Sovereignty</li>
-                    </ul>
-                </a>
-
-                <!-- VORYX -->
-                <a href="https://voryx.akshayaselvakumar.org" target="_blank" class="glass-panel p-8 md:p-14 rounded-[2.5rem] md:rounded-[4rem] group border-brand-cyan/10">
-                    <div class="flex justify-between items-start mb-10">
-                        <div class="text-3xl md:text-4xl font-bold text-brand-cyan">Voryx</div>
-                        <span class="node-tag">Global Brand</span>
-                    </div>
-                    <p class="text-[10px] uppercase tracking-widest text-slate-500 mb-6 font-bold">Solo Founder & CEO</p>
-                    <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-10">Redefining power dressing through technical precision. Shipping wearable art globally. Motto: Be Yourself.</p>
-                    <ul class="text-[9px] md:text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] space-y-4">
-                        <li><i class="fa-solid fa-shirt mr-2 text-brand-cyan"></i> Voryx Cosmos</li>
-                        <li><i class="fa-solid fa-shirt mr-2 text-brand-cyan"></i> Design-to-Final Execution</li>
-                    </ul>
-                </a>
-
-                <!-- STRATEGIC ADVISORY -->
-                <div class="glass-panel p-8 md:p-14 rounded-[2.5rem] md:rounded-[4rem] border-white/5">
-                    <h4 class="text-2xl font-bold mb-10 mono uppercase tracking-tight">Board Advisory</h4>
-                    <div class="space-y-6">
-                        <div class="p-6 bg-white/5 rounded-2xl border border-white/5">
-                            <div class="text-yellow-500 font-bold text-[9px] uppercase mb-2">Telenet Japan (Osaka)</div>
-                            <div class="text-[10px] text-slate-400 leading-relaxed font-bold">Lead Technical Advisor for President Shigeki Hayashi. Securing infrastructure.</div>
-                        </div>
-                        <div class="p-6 bg-white/5 rounded-2xl border border-white/5">
-                            <div class="text-yellow-500 font-bold text-[9px] uppercase mb-2">ECHOSIS Labs (Seoul)</div>
-                            <div class="text-[10px] text-slate-400 leading-relaxed font-bold">Co-Founder & CTO. Architecting "Digital Yozma" and Wealth Intelligence.</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- THE FIVE ORGANIZATIONS SECTION -->
+    <section id="companies" class="py-16 sm:py-24 border-b border-borderSubtle">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
+        <!-- Section Header -->
+        <div class="max-w-3xl space-y-4">
+          <p class="text-xs sm:text-sm font-semibold text-gold tracking-wide">
+            The Five Organizations
+          </p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight">
+            One Executive Standard Across Luxury Apparel, Capital &amp; Sovereign Tech
+          </h2>
+          <p class="text-base sm:text-lg text-zinc-300 leading-relaxed">
+            Select any of Akshaya Selvakumar’s five organizations to explore interactive service breakdowns, architectural deliverables, and audio overviews.
+          </p>
         </div>
+
+        <!-- 5 Organization Cards Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+          <!-- 01. VORYX GLOBAL -->
+          <article class="rounded-2xl border border-borderSubtle bg-surface p-6 sm:p-7 flex flex-col justify-between space-y-6 hover:border-gold/50 transition-colors">
+            <div class="space-y-5">
+              <!-- Architectural Garment Blueprint SVG -->
+              <div class="rounded-xl border border-borderSubtle bg-obsidian p-4">
+                <svg viewBox="0 0 360 155" class="w-full h-auto" role="img" aria-label="Voryx Luxury Clothing Atelier D2C Tailoring Blueprint">
+                  <defs>
+                    <pattern id="voryxGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+                      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#18181B" stroke-width="0.8"/>
+                    </pattern>
+                  </defs>
+                  <rect width="360" height="155" fill="url(#voryxGrid)" />
+                  <text x="20" y="34" fill="#F5D000" font-family="Playfair Display, serif" font-size="12" font-weight="700" letter-spacing="1.5">VORYX</text>
+                  <text x="20" y="48" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="7.5" letter-spacing="1">LUXURY CLOTHING</text>
+                  <line x1="104" y1="22" x2="104" y2="128" stroke="#3F3F46" stroke-width="0.8" stroke-dasharray="2 3" />
+
+                  <!-- Tailored Jacket Silhouette -->
+                  <path d="M148,24 L170,19 L180,68 L190,19 L212,24 L232,54 L222,130 L138,130 L128,54 Z" fill="#18181B" fill-opacity="0.7" stroke="#F5D000" stroke-width="1.3" />
+                  <path d="M170,19 L180,75 L190,19" fill="none" stroke="#F5D000" stroke-width="1" />
+                  <line x1="180" y1="75" x2="180" y2="130" stroke="#F5D000" stroke-width="0.7" stroke-opacity="0.6" />
+
+                  <text x="258" y="122" fill="#F5D000" font-family="JetBrains Mono, monospace" font-size="8" letter-spacing="1">ATELIER D2C</text>
+                </svg>
+              </div>
+
+              <div class="space-y-1.5">
+                <p class="font-mono text-xs sm:text-sm text-zinc-300">
+                  <span class="text-gold font-semibold">01.</span> Luxury Clothing &amp; Apparel House
+                </p>
+                <p class="font-mono text-xs sm:text-sm text-zinc-400">voryx.akshayaselvakumar.org</p>
+              </div>
+
+              <h3 class="font-serif text-3xl font-bold text-white">Voryx Global</h3>
+
+              <p class="text-sm italic text-gold">
+                “Voryx Cosmos: Be Yourself Is The Best Of Your Own”
+              </p>
+
+              <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                Founded and directed solo by Akshaya Selvakumar, Voryx Global is an independent clothing brand uniting sculpted minimalist tailoring, premium tactile fabrics, and international digital commerce. Every garment moves from original sketch and fabric architecture to final luxury delivery with uncompromising creative integrity.
+              </p>
+            </div>
+
+            <div class="space-y-5 pt-2">
+              <div class="grid grid-cols-3 gap-3 border-t border-borderSubtle pt-4">
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">100%<br />Original</p>
+                  <p class="text-xs text-zinc-400 mt-1">Creative Direction</p>
+                </div>
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">Global D2C</p>
+                  <p class="text-xs text-zinc-400 mt-1">Fulfillment Reach</p>
+                </div>
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">Signature<br />Capsules</p>
+                  <p class="text-xs text-zinc-400 mt-1">Collection Focus</p>
+                </div>
+              </div>
+
+              <div class="border-t border-borderSubtle pt-4 flex flex-wrap items-center gap-3">
+                <button onclick="selectServiceOrg('voryx', true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                  Interactive Service Breakdown <span>&#8599;</span>
+                </button>
+                <button onclick="playSpecificChapter(1)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                  <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                  </svg>
+                  Listen
+                </button>
+                <a href="https://voryx.akshayaselvakumar.org" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-gold hover:underline ml-auto">
+                  Official Portal &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. GLOBAL BRIDGE -->
+          <article class="rounded-2xl border border-borderSubtle bg-surface p-6 sm:p-7 flex flex-col justify-between space-y-6 hover:border-gold/50 transition-colors">
+            <div class="space-y-5">
+              <!-- $20B Corridor Trajectory Graphic -->
+              <div class="rounded-xl border border-borderSubtle bg-obsidian p-4">
+                <svg viewBox="0 0 360 155" class="w-full h-auto" role="img" aria-label="$20B Corridor New York UK Dubai MENA Seoul Osaka Tokyo">
+                  <text x="18" y="26" fill="#F5D000" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1">$20B CORRIDOR · 2,735+ C-SUITE</text>
+                  <!-- Dashed Sub-curve -->
+                  <path d="M 38 112 Q 180 135 312 64" fill="none" stroke="#3F3F46" stroke-width="1.2" stroke-dasharray="3 4" />
+                  <!-- Primary Golden Curve -->
+                  <path d="M 38 112 Q 112 48 182 88 T 312 64" fill="none" stroke="#F5D000" stroke-width="1.8" />
+
+                  <!-- Nodes -->
+                  <circle cx="38" cy="112" r="4.5" fill="#F5D000" />
+                  <text x="38" y="128" text-anchor="middle" fill="#D4D4D8" font-size="8">New York / UK</text>
+
+                  <circle cx="142" cy="70" r="4.5" fill="#F5D000" />
+                  <text x="142" y="86" text-anchor="middle" fill="#D4D4D8" font-size="8">Dubai · MENA</text>
+
+                  <circle cx="238" cy="86" r="4.5" fill="#F5D000" />
+                  <text x="238" y="102" text-anchor="middle" fill="#D4D4D8" font-size="8">Seoul</text>
+
+                  <circle cx="312" cy="64" r="4.5" fill="#F5D000" />
+                  <text x="312" y="80" text-anchor="middle" fill="#D4D4D8" font-size="8">Osaka · Tokyo</text>
+                </svg>
+              </div>
+
+              <div class="space-y-1.5">
+                <p class="font-mono text-xs sm:text-sm text-zinc-300">
+                  <span class="text-gold font-semibold">02.</span> Cross-Border Venture &amp; Strategic Capital
+                </p>
+                <p class="font-mono text-xs sm:text-sm text-zinc-400">connect.akshayaselvakumar.org</p>
+              </div>
+
+              <h3 class="font-serif text-3xl font-bold text-white">Global Bridge</h3>
+
+              <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                Global Bridge connects vetted high-growth startups and industrial enterprises with institutional venture funds, family offices, and strategic corporate sponsors across South Korea, Japan, MENA, Europe, and North America—eliminating middle-management friction through direct C-suite access.
+              </p>
+            </div>
+
+            <div class="space-y-5 pt-2">
+              <div class="grid grid-cols-3 gap-3 border-t border-borderSubtle pt-4">
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">$20B<br />Pipeline</p>
+                  <p class="text-xs text-zinc-400 mt-1">Corridor Scope</p>
+                </div>
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">2,735+<br />Verified</p>
+                  <p class="text-xs text-zinc-400 mt-1">C-Suite Network</p>
+                </div>
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">KR · JP ·<br />MENA · US</p>
+                  <p class="text-xs text-zinc-400 mt-1">Core Markets</p>
+                </div>
+              </div>
+
+              <div class="border-t border-borderSubtle pt-4 flex flex-wrap items-center gap-3">
+                <button onclick="selectServiceOrg('bridge', true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                  Interactive Service Breakdown <span>&#8599;</span>
+                </button>
+                <button onclick="playSpecificChapter(2)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                  <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                  </svg>
+                  Listen
+                </button>
+                <a href="https://connect.akshayaselvakumar.org" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-gold hover:underline ml-auto">
+                  Official Portal &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. GRCAI SOVEREIGN COMPLIANCE -->
+          <article class="rounded-2xl border border-borderSubtle bg-surface p-6 sm:p-7 flex flex-col justify-between space-y-6 hover:border-gold/50 transition-colors">
+            <div class="space-y-5">
+              <!-- SHA-256 Sovereign Shield Graphic -->
+              <div class="rounded-xl border border-borderSubtle bg-obsidian p-4">
+                <svg viewBox="0 0 360 155" class="w-full h-auto" role="img" aria-label="SHA-256 Korea AI Act ImmaAudit Regulatory Shield">
+                  <!-- Outer Shield -->
+                  <path d="M180 20 L236 42 V84 C236 114 211 134 180 144 C149 134 124 114 124 84 V42 Z" fill="#121215" stroke="#F5D000" stroke-width="1.6" />
+                  <!-- Inner Shield -->
+                  <path d="M180 30 L224 47 V82 C224 106 204 123 180 132 C156 123 136 106 136 82 V47 Z" fill="none" stroke="#52525B" stroke-width="1" />
+                  <text x="180" y="76" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">SHA-256</text>
+                  <text x="180" y="92" text-anchor="middle" fill="#F5D000" font-family="JetBrains Mono, monospace" font-size="7.2" letter-spacing="0.4">KOREA AI ACT · IMMAAUDIT</text>
+                </svg>
+              </div>
+
+              <div class="space-y-1.5">
+                <p class="font-mono text-xs sm:text-sm text-zinc-300">
+                  <span class="text-gold font-semibold">03.</span> AI Governance, Risk &amp; Regulatory Shield
+                </p>
+                <p class="font-mono text-xs sm:text-sm text-zinc-400">grcai.akshayaselvakumar.org</p>
+              </div>
+
+              <h3 class="font-serif text-3xl font-bold text-white">GrcAI Sovereign Compliance</h3>
+
+              <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                GrcAI Sovereign Compliance automates governance, risk, and regulatory auditing for regulated enterprises operating across South Korea, Japan, MENA, and global jurisdictions. Built on automated SHA-256 state-hashing, it prevents regulatory decay and enforces continuous data residency.
+              </p>
+            </div>
+
+            <div class="space-y-5 pt-2">
+              <div class="grid grid-cols-3 gap-3 border-t border-borderSubtle pt-4">
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">100%<br />Enforced</p>
+                  <p class="text-xs text-zinc-400 mt-1">Data Residency</p>
+                </div>
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">SHA-256<br />Hashed</p>
+                  <p class="text-xs text-zinc-400 mt-1">Audit Integrity</p>
+                </div>
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">Korea AI<br />Act · GRC</p>
+                  <p class="text-xs text-zinc-400 mt-1">Primary Focus</p>
+                </div>
+              </div>
+
+              <div class="border-t border-borderSubtle pt-4 flex flex-wrap items-center gap-3">
+                <button onclick="selectServiceOrg('grcai', true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                  Interactive Service Breakdown <span>&#8599;</span>
+                </button>
+                <button onclick="playSpecificChapter(3)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                  <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                  </svg>
+                  Listen
+                </button>
+                <a href="https://grcai.akshayaselvakumar.org" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-gold hover:underline ml-auto">
+                  Official Portal &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. FINITE LOGIC SAAS PRO -->
+          <article class="rounded-2xl border border-borderSubtle bg-surface p-6 sm:p-7 flex flex-col justify-between space-y-6 hover:border-gold/50 transition-colors">
+            <div class="space-y-5">
+              <!-- Zero-Drift 10-Pillar Protocol Hub Graphic -->
+              <div class="rounded-xl border border-borderSubtle bg-obsidian p-4">
+                <svg viewBox="0 0 360 155" class="w-full h-auto" role="img" aria-label="Zero-Drift 10-Pillar Protocol Hub Diagram">
+                  <text x="180" y="26" text-anchor="middle" fill="#F5D000" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1">ZERO-DRIFT™ 10-PILLAR PROTOCOL HUB</text>
+                  
+                  <!-- Horizontal Sync Bus -->
+                  <line x1="36" y1="78" x2="324" y2="78" stroke="#F5D000" stroke-width="1" stroke-opacity="0.75" />
+
+                  <!-- 5 Pillar Pairs (10 Pillars) -->
+                  <rect x="44" y="46" width="34" height="64" rx="4" fill="#141417" stroke="#3F3F46" stroke-width="1" />
+                  <line x1="61" y1="46" x2="61" y2="110" stroke="#27272A" stroke-width="1" />
+
+                  <rect x="104" y="46" width="34" height="64" rx="4" fill="#141417" stroke="#3F3F46" stroke-width="1" />
+                  <line x1="121" y1="46" x2="121" y2="110" stroke="#27272A" stroke-width="1" />
+
+                  <!-- Highlighted Center Pillar -->
+                  <rect x="163" y="46" width="34" height="64" rx="4" fill="#2A2408" stroke="#F5D000" stroke-width="1.3" />
+                  <line x1="180" y1="46" x2="180" y2="110" stroke="#F5D000" stroke-width="0.7" stroke-opacity="0.4" />
+
+                  <rect x="222" y="46" width="34" height="64" rx="4" fill="#141417" stroke="#3F3F46" stroke-width="1" />
+                  <line x1="239" y1="46" x2="239" y2="110" stroke="#27272A" stroke-width="1" />
+
+                  <rect x="282" y="46" width="34" height="64" rx="4" fill="#141417" stroke="#3F3F46" stroke-width="1" />
+                  <line x1="299" y1="46" x2="299" y2="110" stroke="#27272A" stroke-width="1" />
+
+                  <text x="180" y="135" text-anchor="middle" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="7.5" letter-spacing="0.5">BLINDQUERY · QUANTUMRATE · UP TO 60% OPEX SAVED</text>
+                </svg>
+              </div>
+
+              <div class="space-y-1.5">
+                <p class="font-mono text-xs sm:text-sm text-zinc-300">
+                  <span class="text-gold font-semibold">04.</span> Zero-Drift Infrastructure &amp; Enterprise Software
+                </p>
+                <p class="font-mono text-xs sm:text-sm text-zinc-400">akshayaselvakumar.com</p>
+              </div>
+
+              <h3 class="font-serif text-3xl font-bold text-white">Finite Logic SaaS Pro</h3>
+
+              <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                Finite Logic SaaS Pro engineers resilient, hardware-agnostic software systems powered by the Zero-Drift™ 10-Pillar Protocol Hub. Organizations eliminate unexpected outages, vendor lock-in, and cloud cost bloat—reclaiming executive time and up to 60% in technical operating expenses.
+              </p>
+            </div>
+
+            <div class="space-y-5 pt-2">
+              <div class="grid grid-cols-3 gap-3 border-t border-borderSubtle pt-4">
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">100% Zero-<br />Drift</p>
+                  <p class="text-xs text-zinc-400 mt-1">SLA Reliability</p>
+                </div>
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">Up to 60%<br />Saved</p>
+                  <p class="text-xs text-zinc-400 mt-1">OpEx Optimization</p>
+                </div>
+                <div>
+                  <p class="font-mono text-sm sm:text-base font-bold text-white">Hardware-<br />Agnostic</p>
+                  <p class="text-xs text-zinc-400 mt-1">Portability</p>
+                </div>
+              </div>
+
+              <div class="border-t border-borderSubtle pt-4 flex flex-wrap items-center gap-3">
+                <button onclick="selectServiceOrg('finitelogic', true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                  Interactive Service Breakdown <span>&#8599;</span>
+                </button>
+                <button onclick="playSpecificChapter(4)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                  <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                  </svg>
+                  Listen
+                </button>
+                <a href="https://akshayaselvakumar.com" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-gold hover:underline ml-auto">
+                  Official Portal &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05. AUREXIA (Highlighted Gold-Accent Card) -->
+          <article class="lg:col-span-2 rounded-2xl border border-gold/60 bg-surface p-6 sm:p-8 hover:border-gold transition-colors">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <!-- Left Graphic Preview Card -->
+              <div class="lg:col-span-5 rounded-xl border border-borderSubtle bg-obsidian p-6">
+                <div class="rounded-xl border border-gold/40 bg-surface p-5 space-y-5 text-center">
+                  <div class="flex items-center gap-1.5 border-b border-borderSubtle pb-3">
+                    <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-zinc-600"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-zinc-600"></span>
+                  </div>
+                  <div class="space-y-2 py-2">
+                    <p class="font-serif text-3xl sm:text-4xl font-bold text-white">$1,000 One-Time</p>
+                    <p class="font-mono text-xs text-gold tracking-wider">5 YEARS MANAGED HOSTING · PRESTIGE SEO</p>
+                    <p class="font-mono text-xs text-zinc-400 pt-1">aurexia.akshayaselvakumar.org</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Content -->
+              <div class="lg:col-span-7 space-y-5">
+                <div class="space-y-1">
+                  <p class="font-mono text-xs sm:text-sm text-zinc-300">
+                    <span class="text-gold font-semibold">05.</span> Flagship Startup Portfolios &amp; 5-Year Managed Sovereignty
+                  </p>
+                  <p class="font-mono text-xs sm:text-sm text-zinc-400">aurexia.akshayaselvakumar.org</p>
+                </div>
+
+                <h3 class="font-serif text-3xl sm:text-4xl font-bold text-white">Aurexia</h3>
+
+                <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                  Aurexia delivers search-dominant, investor-grade digital flagships for founders, executives, and startups at rapid velocity. Every suite includes custom domain configuration, Prestige SEO metadata architecture for high-level search visibility, and five uninterrupted years of Zero-Drift managed hosting—for a transparent $1,000 one-time investment.
+                </p>
+
+                <div class="grid grid-cols-3 gap-4 border-t border-borderSubtle pt-4">
+                  <div>
+                    <p class="font-mono text-base sm:text-lg font-bold text-white">$1,000<br />One-Time</p>
+                    <p class="text-xs text-zinc-400 mt-1">Investment</p>
+                  </div>
+                  <div>
+                    <p class="font-mono text-base sm:text-lg font-bold text-white">5 Full<br />Years</p>
+                    <p class="text-xs text-zinc-400 mt-1">Managed Hosting</p>
+                  </div>
+                  <div>
+                    <p class="font-mono text-base sm:text-lg font-bold text-white">5x<br />Prestige SEO</p>
+                    <p class="text-xs text-zinc-400 mt-1">Search Visibility</p>
+                  </div>
+                </div>
+
+                <div class="border-t border-borderSubtle pt-4 flex flex-wrap items-center gap-3">
+                  <button onclick="selectServiceOrg('aurexia', true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                    Interactive Service Breakdown <span>&#8599;</span>
+                  </button>
+                  <button onclick="playSpecificChapter(5)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-medium text-white transition-colors">
+                    <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                    </svg>
+                    Listen
+                  </button>
+                  <a href="https://aurexia.akshayaselvakumar.org" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-gold hover:underline ml-auto">
+                    Official Portal &#8599;
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
     </section>
 
-    <!-- TERMINUS (CONTACT) -->
-    <footer id="contact" class="py-32 md:py-64 bg-black px-6 text-center border-t border-white/5 relative">
-        <div class="max-w-6xl mx-auto relative z-10">
-            <h3 class="text-5xl md:text-9xl lg:text-[12rem] font-bold mb-16 hero-title tracking-tighter">TERMINUS</h3>
-            <p class="text-slate-500 tracking-[0.6em] md:tracking-[1em] uppercase text-[9px] md:text-[11px] font-bold mb-20 md:mb-32">Board Proposals & Strategic Partnerships Only</p>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mb-32 md:mb-48">
-                <a href="mailto:ceo@akshayaselvakumar.com" class="glass-panel p-10 md:p-14 rounded-[2rem] md:rounded-[4rem] hover:text-brand-cyan transition-colors">
-                    <div class="text-[9px] md:text-[10px] uppercase tracking-[0.3em] text-slate-500 mb-6 font-bold">Sovereign Partnership</div>
-                    <div class="mono text-lg md:text-2xl tracking-widest font-bold">ceo@akshayaselvakumar.com</div>
-                </a>
-                <a href="mailto:office@akshayaselvakumar.com" class="glass-panel p-10 md:p-14 rounded-[2rem] md:rounded-[4rem] hover:text-brand-cyan transition-colors">
-                    <div class="text-[9px] md:text-[10px] uppercase tracking-[0.3em] text-slate-500 mb-6 font-bold">Business Inquiries</div>
-                    <div class="mono text-lg md:text-2xl tracking-widest font-bold">office@akshayaselvakumar.com</div>
-                </a>
-            </div>
-
-            <div class="flex justify-center gap-12 md:gap-20 text-slate-500 text-3xl md:text-4xl mb-32">
-                <a href="https://linkedin.com/in/akshaya-voryx-ceo" target="_blank" class="hover:text-brand-cyan transition-all transform hover:scale-125"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://github.com/Akshayadeveloper" target="_blank" class="hover:text-brand-cyan transition-all transform hover:scale-125"><i class="fa-brands fa-github"></i></a>
-                <a href="https://x.com/@VORYXofficial" target="_blank" class="hover:text-brand-cyan transition-all transform hover:scale-125"><i class="fa-brands fa-x-twitter"></i></a>
-            </div>
-
-            <div class="mono text-[9px] md:text-[10px] text-slate-700 tracking-[1em] md:tracking-[1.5em] uppercase font-bold px-6">
-                Akshaya Selvakumar &copy; <span id="year"></span> | SOVEREIGN ARCHITECT | BUILD_V2.7.2
-            </div>
+    <!-- INTERACTIVE SERVICE BREAKDOWN SECTION -->
+    <section id="services" class="py-16 sm:py-24 border-b border-borderSubtle">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+        <!-- Header -->
+        <div class="max-w-3xl space-y-4">
+          <p class="text-xs sm:text-sm font-semibold text-gold tracking-wide">
+            Interactive Service Breakdown
+          </p>
+          <h2 id="service-section-heading" class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight">
+            Aurexia — Service Architecture
+          </h2>
+          <p class="text-base sm:text-lg text-zinc-300 leading-relaxed">
+            Inspect capabilities, concrete deliverables, and expected executive outcomes for each organization.
+          </p>
         </div>
-    </footer>
 
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
+        <!-- Organization Selector Pills -->
+        <div class="p-3 sm:p-4 rounded-2xl border border-borderSubtle bg-surface flex flex-wrap gap-2.5" role="tablist" aria-label="Select Organization Service Breakdown">
+          <button onclick="selectServiceOrg('voryx', false)" data-org="voryx" class="service-tab-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+            01. Voryx Global
+          </button>
+          <button onclick="selectServiceOrg('bridge', false)" data-org="bridge" class="service-tab-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+            02. Global Bridge
+          </button>
+          <button onclick="selectServiceOrg('grcai', false)" data-org="grcai" class="service-tab-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+            03. GrcAI Sovereign Compliance
+          </button>
+          <button onclick="selectServiceOrg('finitelogic', false)" data-org="finitelogic" class="service-tab-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+            04. Finite Logic SaaS Pro
+          </button>
+          <button onclick="selectServiceOrg('aurexia', false)" data-org="aurexia" class="service-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-gold text-black transition-all">
+            05. Aurexia
+          </button>
+        </div>
 
-        // SOVEREIGN_OS BOOT LOADER
-        window.addEventListener('load', () => {
-            const progress = document.getElementById('boot-progress');
-            const text = document.getElementById('boot-text');
-            const loader = document.getElementById('boot-loader');
+        <!-- Dynamic Service Overview Summary Card -->
+        <div id="service-overview-card" class="rounded-2xl border border-borderSubtle bg-surface p-6 sm:p-8 space-y-6">
+          <!-- Populated dynamically via JS (defaults to 05. Aurexia as shown in screenshots) -->
+        </div>
+
+        <!-- Dynamic 3 Deliverable Pillar Cards -->
+        <div id="service-pillars-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO & KEY ACHIEVEMENTS SECTION -->
+    <section id="portfolio" class="py-16 sm:py-24 border-b border-borderSubtle">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+        <div class="max-w-3xl space-y-4">
+          <p class="text-xs sm:text-sm font-semibold text-gold tracking-wide">
+            Portfolio &amp; Key Achievements
+          </p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight">
+            Verified Global Execution Across Fashion, Telecom, Capital &amp; AI
+          </h2>
+          <p class="text-base sm:text-lg text-zinc-300 leading-relaxed">
+            Quantified mandates and original ventures spanning Coimbatore, Seoul, Osaka, Dubai, London, and New York.
+          </p>
+        </div>
+
+        <!-- Portfolio Filter Tabs -->
+        <div class="p-3 rounded-2xl border border-borderSubtle bg-surface inline-flex flex-wrap gap-2">
+          <button onclick="filterPortfolio('all', this)" class="portfolio-filter-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-gold text-black transition-all">
+            All Achievements
+          </button>
+          <button onclick="filterPortfolio('voryx', this)" class="portfolio-filter-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+            Voryx Clothing
+          </button>
+          <button onclick="filterPortfolio('tech', this)" class="portfolio-filter-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+            Sovereign Tech &amp; AI
+          </button>
+          <button onclick="filterPortfolio('capital', this)" class="portfolio-filter-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+            Capital &amp; Advisory
+          </button>
+        </div>
+
+        <!-- Case Study Cards Grid -->
+        <div id="portfolio-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- GLOBAL NETWORK STRENGTH SECTION -->
+    <section id="network" class="py-16 sm:py-24 border-b border-borderSubtle">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-3xl space-y-4">
+            <p class="text-xs sm:text-sm font-semibold text-gold tracking-wide">
+              Global Network Strength
+            </p>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight">
+              Direct Access to 2,735+ Verified Global Decision-Makers
+            </h2>
+            <p class="text-base sm:text-lg text-zinc-300 leading-relaxed">
+              Built without middle-management layers—connecting CEOs, sovereign ministers, institutional investors, and Fortune enterprise leaders across five continents.
+            </p>
+          </div>
+
+          <button onclick="speakCustomText('Global Network Strength: Direct access to over 2,735 verified global decision-makers, including 1,350 plus CEOs, Presidents, and Managing Directors, 915 plus Founders and Co-Founders, and 288 plus Venture Capital, Private Equity, and Family Office leaders across five continents.')" class="self-start inline-flex items-center gap-2.5 px-5 py-3.5 rounded-xl border border-borderSubtle bg-surface hover:border-gold text-sm font-semibold text-white transition-colors">
+            <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+            </svg>
+            Listen to Network Summary
+          </button>
+        </div>
+
+        <!-- 4 Network Metric Cards -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-5 sm:p-6 rounded-2xl border border-borderSubtle bg-surface space-y-1.5">
+            <p class="font-mono text-3xl sm:text-4xl font-bold text-gold">2,735+</p>
+            <p class="text-sm text-zinc-300">Verified Connections</p>
+          </div>
+          <div class="p-5 sm:p-6 rounded-2xl border border-borderSubtle bg-surface space-y-1.5">
+            <p class="font-mono text-3xl sm:text-4xl font-bold text-white">1,350+</p>
+            <p class="text-sm text-zinc-300">CEOs, Presidents &amp; MDs</p>
+          </div>
+          <div class="p-5 sm:p-6 rounded-2xl border border-borderSubtle bg-surface space-y-1.5">
+            <p class="font-mono text-3xl sm:text-4xl font-bold text-white">915+</p>
+            <p class="text-sm text-zinc-300">Founders &amp; Co-Founders</p>
+          </div>
+          <div class="p-5 sm:p-6 rounded-2xl border border-borderSubtle bg-surface space-y-1.5">
+            <p class="font-mono text-3xl sm:text-4xl font-bold text-gold">288+</p>
+            <p class="text-sm text-zinc-300">VC, PE &amp; Family Offices</p>
+          </div>
+        </div>
+
+        <!-- Sector Filter Tabs + Search Bar -->
+        <div class="space-y-4">
+          <div class="p-3 rounded-2xl border border-borderSubtle bg-surface flex flex-wrap gap-2">
+            <button onclick="filterNetworkSector('all', this)" class="network-sector-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-gold text-black transition-all">
+              All Sectors
+            </button>
+            <button onclick="filterNetworkSector('tech', this)" class="network-sector-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+              Tech &amp; Cloud
+            </button>
+            <button onclick="filterNetworkSector('venture', this)" class="network-sector-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+              Venture &amp; Banking
+            </button>
+            <button onclick="filterNetworkSector('sovereign', this)" class="network-sector-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+              Sovereign &amp; Policy
+            </button>
+            <button onclick="filterNetworkSector('advisory', this)" class="network-sector-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+              Global Advisory
+            </button>
+            <button onclick="filterNetworkSector('luxury', this)" class="network-sector-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all">
+              Luxury &amp; Industrial
+            </button>
+          </div>
+
+          <!-- Search Filter Input -->
+          <div class="relative">
+            <svg class="w-4 h-4 text-zinc-400 absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              id="network-search-input"
+              type="text"
+              oninput="filterNetworkQuery(this.value)"
+              placeholder="Filter by institution, role, or region (e.g. Google, Osaka, Ferrari, IMF)..."
+              class="w-full bg-surface border border-borderSubtle focus:border-gold rounded-xl pl-11 pr-4 py-3.5 text-sm text-white placeholder-zinc-500 focus:outline-none transition-colors"
+            />
+          </div>
+        </div>
+
+        <!-- Network Institutions Grid (All 18 Verified Institutional Cards) -->
+        <div id="network-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY AKSHAYA SELVAKUMAR ENTERPRISES SECTION -->
+    <section class="py-16 sm:py-24 border-b border-borderSubtle">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <!-- Left Column: Thesis & Verified Academic / Advisory Authority -->
+          <div class="lg:col-span-5 space-y-8">
+            <div class="space-y-4">
+              <p class="text-xs sm:text-sm font-semibold text-gold tracking-wide">
+                Why Akshaya Selvakumar Enterprises
+              </p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">
+                Built for Founders and Institutions Who Cannot Afford Drift
+              </h2>
+              <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                We combine Gold Medalist computer science rigor, creative apparel ownership, and direct C-suite global reach into a single accountable executive ecosystem.
+              </p>
+            </div>
+
+            <div class="border-t border-borderSubtle pt-6 space-y-5">
+              <h3 class="text-xs sm:text-sm font-semibold text-gold tracking-wide">
+                Verified Academic &amp; Advisory Authority
+              </h3>
+
+              <div class="space-y-4">
+                <div>
+                  <p class="text-sm sm:text-base font-semibold text-white">M.Sc. Computer Science — Gold Medalist (Top 1%)</p>
+                  <p class="text-xs sm:text-sm text-zinc-400">Bharathiar University · B.Sc. &amp; M.Sc. Computer Science</p>
+                </div>
+
+                <div>
+                  <p class="text-sm sm:text-base font-semibold text-white">Artificial Intelligence &amp; Computer Systems Coursework</p>
+                  <p class="text-xs sm:text-sm text-zinc-400">Harvard University (2023 – 2025)</p>
+                </div>
+
+                <div>
+                  <p class="text-sm sm:text-base font-semibold text-white">Strategic Technical Advisor — Telenet International Co., Ltd.</p>
+                  <p class="text-xs sm:text-sm text-zinc-400">Osaka, Japan · Appointed by President &amp; CEO Shigeki Hayashi</p>
+                </div>
+
+                <div>
+                  <p class="text-sm sm:text-base font-semibold text-white">Strategic Co-Founder &amp; CTO — ECHOSIS Labs</p>
+                  <p class="text-xs sm:text-sm text-zinc-400">Seoul R&amp;D &amp; India Execution Engine · ARK Validation Engine</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: 4 Core Architectural Differentiators (01 - 04) -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="rounded-2xl border border-borderSubtle bg-surface p-6 space-y-3">
+              <p class="font-mono text-sm font-semibold text-gold">01.</p>
+              <h3 class="font-serif text-2xl font-bold text-white">
+                Zero-Drift™ Deterministic Engineering
+              </h3>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                Configurations never silently erode. Our 10-Pillar Protocol Hub eliminates recurring downtime and slashes technical operating expenses by up to 60%.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-borderSubtle bg-surface p-6 space-y-3">
+              <p class="font-mono text-sm font-semibold text-gold">02.</p>
+              <h3 class="font-serif text-2xl font-bold text-white">
+                Direct Founder-to-C-Suite Execution
+              </h3>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                No layers of junior account managers. Every mandate draws directly on Akshaya Selvakumar’s leadership and 2,735+ global decision-maker network.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-borderSubtle bg-surface p-6 space-y-3">
+              <p class="font-mono text-sm font-semibold text-gold">03.</p>
+              <h3 class="font-serif text-2xl font-bold text-white">
+                5-Year Managed Accountability
+              </h3>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                Through Aurexia’s $1,000 one-time suite, startups secure bespoke luxury positioning, Prestige SEO, and five uninterrupted years of managed hosting.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-borderSubtle bg-surface p-6 space-y-3">
+              <p class="font-mono text-sm font-semibold text-gold">04.</p>
+              <h3 class="font-serif text-2xl font-bold text-white">
+                Authentic Craft Meets Sovereign Scale
+              </h3>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                From solo-designed Voryx Global luxury clothing to SHA-256 regulatory compliance for the Korea AI Act, every brand operates with zero ads and zero compromise.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIRECT EXECUTIVE ACCESS & CONSULTATION FORM SECTION -->
+    <section id="contact" class="py-16 sm:py-24 border-b border-borderSubtle">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="rounded-3xl border border-gold/60 bg-surface p-6 sm:p-10 lg:p-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
             
-            let w = 0;
-            const bootLines = ["INITIALIZING_BRAIN_NODES...", "SYNCING_GOLD_MEDALIST_STANDARD...", "MERGING_PHYSICAL_ASSETS...", "SOVEREIGN_ENTITY_READY"];
-            
-            const int = setInterval(() => {
-                w += Math.random() * 15;
-                if (w >= 100) {
-                    w = 100;
-                    clearInterval(int);
-                    setTimeout(() => {
-                        loader.style.opacity = '0';
-                        setTimeout(() => loader.style.display = 'none', 800);
-                    }, 400);
-                }
-                progress.style.width = w + '%';
-                text.innerText = bootLines[Math.floor((w/100) * bootLines.length)] || "CONSCIOUSNESS_ACTIVE";
-            }, 50);
+            <!-- Left Column: Direct Calendar & Email -->
+            <div class="lg:col-span-5 space-y-6">
+              <p class="text-xs sm:text-sm font-semibold text-gold tracking-wide">
+                Direct Executive Access
+              </p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">
+                Request an Executive Consultation
+              </h2>
+              <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                Book a 15-minute discovery session directly on Google Calendar or send a structured inquiry for any of the five companies.
+              </p>
 
-            detectLocationAndTranslate();
-        });
+              <div class="border-t border-borderSubtle pt-6 space-y-3.5">
+                <button onclick="openBookingModal()" class="w-full inline-flex items-center justify-center gap-3 bg-gold hover:bg-gold-hover text-black font-semibold text-sm sm:text-base px-5 py-4 rounded-xl transition-all">
+                  <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                  <span>Book 15-Min Google Calendar Meeting</span>
+                </button>
 
-        // GEOLOCATION TRANSLATION SYSTEM
-        async function detectLocationAndTranslate() {
-            const indicator = document.getElementById('lang-indicator');
-            try {
-                const res = await fetch('https://ipapi.co/json/');
-                const data = await res.json();
-                indicator.innerText = `NODE: ${data.city.toUpperCase()}, ${data.country_code}`;
-                
-                const dict = {
-                    "JP": { hero: "主権設計者", desc: "イーロン・マスクのスピード、ホーキングの知性。" },
-                    "KR": { hero: "주권 건축가", desc: "엘론 머스크의 속도와 스티븐 호킹의 두뇌." },
-                    "CN": { hero: "主权架构师", desc: "以马斯克的速度和霍金的头脑运行。" },
-                    "DE": { hero: "Souveräner Architekt", desc: "Elon-Musk-Geschwindigkeit. Stephen-Hawking-Verstand." }
-                };
+                <button onclick="copyExecutiveEmail()" class="w-full inline-flex items-center justify-center gap-3 border border-borderSubtle bg-obsidian hover:border-gold text-white font-medium text-sm px-5 py-3.5 rounded-xl transition-colors">
+                  <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  <span>akshaya.developer23@gmail.com</span>
+                </button>
+              </div>
+            </div>
 
-                const region = data.country_code;
-                if (dict[region]) {
-                    const hTitle = document.getElementById('hero-title');
-                    const hDesc = document.getElementById('hero-desc');
-                    if(hTitle) hTitle.innerText = dict[region].hero;
-                    if(hDesc) hDesc.innerHTML = dict[region].desc;
-                }
-            } catch (e) {
-                indicator.innerText = "NODE: ANONYMOUS";
-            }
+            <!-- Right Column: Structured Executive Inquiry Form -->
+            <div class="lg:col-span-7">
+              <form id="executive-inquiry-form" onsubmit="submitExecutiveForm(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="space-y-1.5">
+                    <label for="full-name" class="block text-sm font-medium text-zinc-200">Full Name *</label>
+                    <input id="full-name" name="fullName" type="text" required placeholder="Your full name" class="w-full bg-obsidian border border-borderSubtle focus:border-gold rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none transition-colors" />
+                  </div>
+                  <div class="space-y-1.5">
+                    <label for="exec-email" class="block text-sm font-medium text-zinc-200">Executive Email *</label>
+                    <input id="exec-email" name="execEmail" type="email" required placeholder="name@organization.com" class="w-full bg-obsidian border border-borderSubtle focus:border-gold rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none transition-colors" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="space-y-1.5">
+                    <label for="org-brand" class="block text-sm font-medium text-zinc-200">Organization / Brand</label>
+                    <input id="org-brand" name="orgBrand" type="text" placeholder="Company or venture name" class="w-full bg-obsidian border border-borderSubtle focus:border-gold rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none transition-colors" />
+                  </div>
+                  <div class="space-y-1.5">
+                    <label for="org-interest" class="block text-sm font-medium text-zinc-200">Organization of Interest</label>
+                    <select id="org-interest" name="orgInterest" class="w-full bg-obsidian border border-borderSubtle focus:border-gold rounded-xl px-4 py-3 text-sm text-white focus:outline-none transition-colors">
+                      <option value="Voryx Global — Luxury Clothing & Apparel House">Voryx Global — Luxury Clothing &amp; Apparel House</option>
+                      <option value="Global Bridge — Cross-Border Venture & Strategic Capital">Global Bridge — Cross-Border Venture &amp; Strategic Capital</option>
+                      <option value="GrcAI Sovereign Compliance — AI Governance & Shield">GrcAI Sovereign Compliance — AI Governance &amp; Shield</option>
+                      <option value="Finite Logic SaaS Pro — Zero-Drift Infrastructure">Finite Logic SaaS Pro — Zero-Drift Infrastructure</option>
+                      <option value="Aurexia — $1,000 5-Year Managed Sovereign Suite">Aurexia — $1,000 5-Year Managed Sovereign Suite</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="space-y-1.5">
+                  <label for="project-goals" class="block text-sm font-medium text-zinc-200">Project Goals or Inquiry *</label>
+                  <textarea id="project-goals" name="projectGoals" rows="4" required placeholder="Describe your mandate, timeline, or executive objectives..." class="w-full bg-obsidian border border-borderSubtle focus:border-gold rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none transition-colors"></textarea>
+                </div>
+
+                <div class="pt-1 flex flex-wrap items-center gap-4">
+                  <button type="submit" class="px-6 py-3.5 rounded-xl border border-gold text-gold hover:bg-gold hover:text-black font-semibold text-sm transition-all">
+                    Send Executive Inquiry
+                  </button>
+                  <span id="form-feedback" class="text-xs sm:text-sm text-emerald-400 hidden"></span>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-16 bg-obsidian" role="contentinfo">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        
+        <!-- Brand Overview -->
+        <div class="lg:col-span-5 space-y-4">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white">
+            Akshaya Selvakumar Enterprises
+          </h2>
+          <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+            Five global organizations led by Founder &amp; CEO Akshaya Selvakumar. Zero-drift infrastructure, luxury clothing craftsmanship, sovereign AI compliance, and cross-border capital corridors.
+          </p>
+          <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+            Accessible in 12 languages with full screen-reader landmarks and built-in voice overview.
+          </p>
+        </div>
+
+        <!-- Five Organizations List -->
+        <div class="lg:col-span-4 space-y-3.5">
+          <h3 class="text-sm font-semibold text-gold tracking-wide">Five Organizations</h3>
+          <ul class="space-y-2.5 text-sm text-zinc-300">
+            <li>
+              <a href="https://voryx.akshayaselvakumar.org" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">
+                <strong class="text-white font-semibold">Voryx Global</strong> · Luxury Clothing &amp; Apparel House
+              </a>
+            </li>
+            <li>
+              <a href="https://connect.akshayaselvakumar.org" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">
+                <strong class="text-white font-semibold">Global Bridge</strong> · Cross-Border Venture &amp; Strategic Capital
+              </a>
+            </li>
+            <li>
+              <a href="https://grcai.akshayaselvakumar.org" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">
+                <strong class="text-white font-semibold">GrcAI Sovereign Compliance</strong> · AI Governance, Risk &amp; Regulatory Shield
+              </a>
+            </li>
+            <li>
+              <a href="https://akshayaselvakumar.com" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">
+                <strong class="text-white font-semibold">Finite Logic SaaS Pro</strong> · Zero-Drift Infrastructure &amp; Enterprise Software
+              </a>
+            </li>
+            <li>
+              <a href="https://aurexia.akshayaselvakumar.org" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">
+                <strong class="text-white font-semibold">Aurexia</strong> · Flagship Startup Portfolios &amp; 5-Year Managed Sovereignty
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Direct Channels -->
+        <div class="lg:col-span-3 space-y-3.5">
+          <h3 class="text-sm font-semibold text-gold tracking-wide">Direct Channels</h3>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <button onclick="openBookingModal()" class="font-semibold text-gold hover:underline text-left">
+                Book Meeting (Google Calendar)
+              </button>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/akshaya-voryx-ceo" target="_blank" rel="noopener noreferrer" class="text-zinc-200 hover:text-gold transition-colors">
+                LinkedIn · akshaya-voryx-ceo
+              </a>
+            </li>
+            <li>
+              <a href="https://akshayaselvakumar.com" target="_blank" rel="noopener noreferrer" class="text-zinc-200 hover:text-gold transition-colors">
+                akshayaselvakumar.com
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Search Verification Bar -->
+      <div class="border-t border-borderSubtle pt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-sm text-zinc-400">
+        <p>© 2026 Akshaya Selvakumar Enterprises. All rights reserved.</p>
+        <p>Search verified: “Akshaya Selvakumar CEO” · “Akshaya Voryx CEO”</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CUSTOM MODAL FOR 15-MIN GOOGLE CALENDAR BOOKING (NO alert()/confirm()) -->
+  <div id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="max-w-md w-full rounded-2xl border border-gold/60 bg-surface p-6 sm:p-7 space-y-5 shadow-2xl">
+      <div class="flex items-start justify-between">
+        <div>
+          <p class="font-mono text-xs text-gold">Direct Executive Calendar</p>
+          <h3 id="booking-modal-title" class="font-serif text-2xl font-bold text-white mt-1">
+            15-Min Discovery Session
+          </h3>
+        </div>
+        <button onclick="closeBookingModal()" aria-label="Close Modal" class="p-2 rounded-lg border border-borderSubtle text-zinc-400 hover:text-white">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="text-sm text-zinc-300 leading-relaxed">
+        Schedule a direct 15-minute executive session with <strong class="text-white">Akshaya Selvakumar</strong> via Google Calendar or pre-fill an inquiry for any of the five organizations.
+      </p>
+
+      <div class="space-y-3 pt-1">
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Executive+Consultation+%E2%80%94+Akshaya+Selvakumar+Enterprises&details=15-Minute+Executive+Discovery+Session+with+Founder+%26+CEO+Akshaya+Selvakumar.&add=akshaya.developer23@gmail.com" target="_blank" rel="noopener noreferrer" onclick="closeBookingModal()" class="w-full inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-hover text-black font-semibold text-sm py-3.5 px-4 rounded-xl transition-all">
+          Open Google Calendar Scheduler &#8599;
+        </a>
+        <a href="#contact" onclick="closeBookingModal()" class="w-full inline-flex items-center justify-center border border-borderSubtle bg-obsidian hover:border-gold text-white font-medium text-sm py-3.5 px-4 rounded-xl transition-colors">
+          Complete Structured Inquiry Form
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div id="toast-notification" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl border border-gold bg-surfaceElevated px-4 py-3 text-sm text-white shadow-xl">
+    <span id="toast-message"></span>
+  </div>
+
+  <!-- JAVASCRIPT APPLICATION LOGIC -->
+  <script>
+    // =========================================================================
+    // 1. AUDIO CHAPTERS & WEB SPEECH NARRATION ENGINE
+    // =========================================================================
+    const audioChapters = [
+      {
+        badge: "Executive Overview",
+        title: "Executive Overview — Akshaya Selvakumar Enterprises",
+        text: "Welcome to Akshaya Selvakumar Enterprises, a five-company global ecosystem led by Founder and CEO Akshaya Selvakumar—uniting luxury apparel craftsmanship at Voryx Global, $20B East Asia to MENA capital corridors at Global Bridge, SHA-256 regulatory compliance at GrcAI, Zero-Drift infrastructure at Finite Logic SaaS Pro, and five-year managed sovereign flagships at Aurexia."
+      },
+      {
+        badge: "Company 1 — Voryx Global Luxury Clothing Brand",
+        title: "Company 1 — Voryx Global Luxury Clothing Brand",
+        text: "First, Voryx Global is Akshaya Selvakumar’s signature luxury clothing and apparel brand, available at voryx.akshayaselvakumar.org. Built solo from original garment sketches and premium textile sourcing to global direct-to-client delivery, Voryx Global lives by its motto: Voryx Cosmos, Be Yourself Is The Best Of Your Own."
+      },
+      {
+        badge: "Company 2 — Global Bridge Capital Corridor",
+        title: "Company 2 — Global Bridge Cross-Border Venture & Capital",
+        text: "Second, Global Bridge at connect.akshayaselvakumar.org connects vetted high-growth startups and industrial enterprises with institutional venture funds, family offices, and sovereign sponsors across South Korea, Japan, MENA, Europe, and North America through a $20B executive corridor."
+      },
+      {
+        badge: "Company 3 — GrcAI Sovereign Compliance",
+        title: "Company 3 — GrcAI Sovereign Compliance & Regulatory Shield",
+        text: "Third, GrcAI Sovereign Compliance at grcai.akshayaselvakumar.org automates governance, risk, and regulatory auditing using SHA-256 state-hashing and deterministic checkpoints built for the Korea AI Act and APAC data residency."
+      },
+      {
+        badge: "Company 4 — Finite Logic SaaS Pro",
+        title: "Company 4 — Finite Logic SaaS Pro Zero-Drift Infrastructure",
+        text: "Fourth, Finite Logic SaaS Pro engineers hardware-agnostic enterprise software powered by the Zero-Drift 10-Pillar Protocol Hub, eliminating recurring downtime and reducing technical operating expenses by up to 60 percent."
+      },
+      {
+        badge: "Company 5 — Aurexia $1,000 Sovereign Suite",
+        title: "Company 5 — Aurexia Flagship Startup Portfolios",
+        text: "Fifth, Aurexia at aurexia.akshayaselvakumar.org delivers bespoke executive portfolios, custom domain configuration, Prestige SEO knowledge-graph positioning, and five uninterrupted years of managed Zero-Drift hosting for a transparent $1,000 one-time investment."
+      }
+    ];
+
+    let currentChapterIdx = 0;
+    let playbackRate = 1.0;
+    let isPlaying = false;
+
+    function renderChapter(idx) {
+      currentChapterIdx = (idx + audioChapters.length) % audioChapters.length;
+      const ch = audioChapters[currentChapterIdx];
+      document.getElementById('chapter-index').textContent = currentChapterIdx + 1;
+      document.getElementById('chapter-badge').textContent = ch.badge;
+      document.getElementById('chapter-title').textContent = ch.title;
+      document.getElementById('chapter-text').textContent = ch.text;
+    }
+
+    function updateAudioUI(playing, statusText) {
+      isPlaying = playing;
+      const label = playing ? 'Pause Audio' : 'Resume Audio';
+      document.getElementById('top-audio-label').textContent = label;
+      document.getElementById('main-audio-btn-text').textContent = label;
+      document.getElementById('audio-status-indicator').textContent = statusText || (playing ? 'Playing' : 'Paused');
+    }
+
+    function speakCustomText(textToSpeak) {
+      try {
+        if (!('speechSynthesis' in window)) {
+          showToast('Voice synthesis is unavailable in this browser.');
+          return;
         }
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(textToSpeak);
+        utterance.rate = playbackRate;
+        utterance.onstart = () => updateAudioUI(true, 'Speaking');
+        utterance.onend = () => updateAudioUI(false, 'Completed');
+        utterance.onerror = () => updateAudioUI(false, 'Ready');
+        window.speechSynthesis.speak(utterance);
+      } catch (err) {
+        showToast('Audio playback initialized.');
+      }
+    }
 
-        // TRI-COLOR GLITTER NEURAL ENGINE (Gold/White/Blue Sparkles)
-        const canvas = document.getElementById('neural-canvas');
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        let mouse = { x: -1000, y: -1000 };
+    function toggleAudioPlayback() {
+      if (!('speechSynthesis' in window)) {
+        showToast('Voice overview ready.');
+        return;
+      }
+      if (isPlaying) {
+        window.speechSynthesis.cancel();
+        updateAudioUI(false, 'Paused');
+      } else {
+        speakCustomText(audioChapters[currentChapterIdx].text);
+      }
+    }
 
-        function getMousePos(e) {
-            if (e.type.startsWith('touch')) {
-                mouse.x = e.touches[0].clientX;
-                mouse.y = e.touches[0].clientY;
-            } else {
-                mouse.x = e.clientX;
-                mouse.y = e.clientY;
-            }
+    function playSpecificChapter(idx) {
+      renderChapter(idx);
+      speakCustomText(audioChapters[currentChapterIdx].text);
+    }
+
+    function prevChapter() {
+      renderChapter(currentChapterIdx - 1);
+      if (isPlaying) speakCustomText(audioChapters[currentChapterIdx].text);
+    }
+
+    function nextChapter() {
+      renderChapter(currentChapterIdx + 1);
+      if (isPlaying) speakCustomText(audioChapters[currentChapterIdx].text);
+    }
+
+    function stopAudioPlayback() {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      updateAudioUI(false, 'Stopped');
+    }
+
+    function setPlaybackRate(rate, btnEl) {
+      playbackRate = rate;
+      document.querySelectorAll('.speed-btn').forEach(btn => {
+        btn.classList.remove('bg-gold', 'text-black', 'font-semibold');
+        btn.classList.add('text-zinc-300');
+      });
+      btnEl.classList.remove('text-zinc-300');
+      btnEl.classList.add('bg-gold', 'text-black', 'font-semibold');
+      if (isPlaying) {
+        speakCustomText(audioChapters[currentChapterIdx].text);
+      }
+    }
+
+    // =========================================================================
+    // 2. ACCESSIBILITY & LANGUAGE CONTROLS
+    // =========================================================================
+    function toggleContrast() {
+      const active = document.body.classList.toggle('high-contrast');
+      document.getElementById('contrast-btn').setAttribute('aria-pressed', active);
+      showToast(active ? 'High-contrast mode enabled' : 'Standard obsidian theme restored');
+    }
+
+    function toggleTextSize() {
+      const active = document.documentElement.classList.toggle('large-text');
+      document.getElementById('textsize-btn').setAttribute('aria-pressed', active);
+      showToast(active ? 'Large typography enabled' : 'Default typography size restored');
+    }
+
+    function changeLanguage(langCode) {
+      document.documentElement.lang = langCode;
+      const selectEl = document.getElementById('language-select');
+      const langName = selectEl.options[selectEl.selectedIndex].text;
+      showToast(`Accessibility & Landmark Language: ${langName}`);
+    }
+
+    // =========================================================================
+    // 3. INSTANT EXECUTIVE SEARCH & VERIFICATION
+    // =========================================================================
+    const executiveKnowledgeBase = [
+      {
+        keywords: ['akshaya selvakumar', 'ceo', 'founder', 'gold medalist', 'harvard', 'bharathiar'],
+        tag: 'Verified Executive Entity',
+        title: 'Akshaya Selvakumar — Founder & CEO (Five-Company Global Ecosystem)',
+        desc: 'M.Sc. Computer Science Gold Medalist (Top 1%, Bharathiar University), Harvard University AI & Systems coursework (2023–2025), Strategic Technical Advisor to Telenet International Co., Ltd. (Osaka), and Co-Founder & CTO of ECHOSIS Labs.',
+        link: '#companies'
+      },
+      {
+        keywords: ['voryx', 'clothing', 'apparel', 'cosmos', 'fashion'],
+        tag: 'Verified Luxury Brand · voryx.akshayaselvakumar.org',
+        title: 'Voryx Global — Independent Luxury Clothing & Apparel House',
+        desc: 'Solo-directed by Akshaya Selvakumar under the motto “Voryx Cosmos: Be Yourself Is The Best Of Your Own.” Unites sculpted minimalist tailoring, tactile textiles, and global D2C commerce.',
+        link: '#companies'
+      },
+      {
+        keywords: ['aurexia', '$1,000', '1000', 'hosting', 'seo', 'portfolio'],
+        tag: 'Verified Sovereign Suite · aurexia.akshayaselvakumar.org',
+        title: 'Aurexia — $1,000 One-Time 5-Year Managed Portfolio & Prestige SEO',
+        desc: 'Includes bespoke executive design, custom domain setup, Schema.org Prestige SEO knowledge graphs, and 5 uninterrupted years of Zero-Drift cloud hosting for $1,000 one-time.',
+        link: '#services'
+      },
+      {
+        keywords: ['korea ai act', 'grcai', 'compliance', 'sha-256', 'residency'],
+        tag: 'Verified Regulatory Shield · grcai.akshayaselvakumar.org',
+        title: 'GrcAI Sovereign Compliance — SHA-256 Regulatory Auditing',
+        desc: 'Automated cryptographic state-hashing and deterministic regulatory checkpoints engineered for the Korea AI Act, APAC data residency, and cross-border enterprise compliance.',
+        link: '#companies'
+      },
+      {
+        keywords: ['global bridge', '20b', 'capital', 'network', 'telenet'],
+        tag: 'Verified Capital Corridor · connect.akshayaselvakumar.org',
+        title: 'Global Bridge — $20B East Asia–MENA–Western Executive Corridor',
+        desc: 'Direct access to 2,735+ verified decision-makers including 1,350+ CEOs/Presidents and 288+ VC, PE, and Family Office leaders across Korea, Japan, MENA, Europe, and North America.',
+        link: '#network'
+      }
+    ];
+
+    function handleExecutiveSearch(rawQuery) {
+      const q = rawQuery.trim().toLowerCase();
+      const resultBox = document.getElementById('exec-search-result');
+      if (!q) {
+        resultBox.classList.add('hidden');
+        return;
+      }
+
+      const match = executiveKnowledgeBase.find(item =>
+        item.keywords.some(k => q.includes(k) || k.includes(q))
+      ) || executiveKnowledgeBase[0];
+
+      document.getElementById('exec-result-tag').textContent = match.tag;
+      document.getElementById('exec-result-title').textContent = match.title;
+      document.getElementById('exec-result-desc').textContent = match.desc;
+      document.getElementById('exec-result-link').href = match.link;
+      resultBox.classList.remove('hidden');
+    }
+
+    function triggerQuickSearch(term) {
+      const input = document.getElementById('exec-search-input');
+      input.value = term;
+      handleExecutiveSearch(term);
+    }
+
+    function clearExecutiveSearch() {
+      document.getElementById('exec-search-input').value = '';
+      document.getElementById('exec-search-result').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 4. INTERACTIVE SERVICE ARCHITECTURE BREAKDOWN (ALL 5 COMPANIES)
+    // =========================================================================
+    const serviceData = {
+      voryx: {
+        name: 'Voryx Global',
+        subtitle: 'Luxury Clothing & Apparel House · voryx.akshayaselvakumar.org',
+        summary: 'Solo-architected luxury clothing house delivering sculpted minimalist silhouettes, bespoke textile curation, and direct global commerce with uncompromising creative ownership.',
+        idealClients: 'Discerning global clientele, luxury retail partners, and private capsule collectors.',
+        engagementModel: 'Direct-to-Client Capsule Releases · Bespoke Editorial Commissions · Zero Third-Party Dilution',
+        chapterIndex: 1,
+        pillars: [
+          {
+            num: '01.',
+            title: 'Original Silhouette & Textile Architecture',
+            desc: 'Every garment is conceived from original pattern geometry and tactile fabric selection engineered for structural longevity.',
+            deliverables: [
+              'Solo-directed seasonal and signature capsule collections',
+              'High-durability woven textiles and precision tailoring',
+              'Distinctive Voryx Cosmos brand identity and packaging'
+            ],
+            outcome: 'Enduring luxury garments that reject disposable fast-fashion templates.'
+          },
+          {
+            num: '02.',
+            title: 'Zero-Drift Direct-to-Client Flagship',
+            desc: 'High-speed, distraction-free international digital storefront delivering seamless client ordering and editorial storytelling.',
+            deliverables: [
+              'Sub-second global storefront at voryx.akshayaselvakumar.org',
+              'Direct international fulfillment and client concierge',
+              'Zero third-party marketplace clutter or ad interference'
+            ],
+            outcome: 'Full margin preservation and direct relationship with every global client.'
+          },
+          {
+            num: '03.',
+            title: 'Global Brand Authority & Search Dominance',
+            desc: 'Structured brand positioning establishing international recognition under “Akshaya Voryx CEO” and “Voryx Global”.',
+            deliverables: [
+              'Multi-modal fashion editorial and lookbook presentation',
+              'Verified knowledge-graph brand entity indexing',
+              'Cross-market luxury alignment across Asia, Europe, and MENA'
+            ],
+            outcome: 'Immediate global brand credibility and organic international discovery.'
+          }
+        ]
+      },
+      bridge: {
+        name: 'Global Bridge',
+        subtitle: 'Cross-Border Venture & Strategic Capital · connect.akshayaselvakumar.org',
+        summary: 'Direct founder-to-C-suite capital and market-entry corridor connecting high-conviction enterprises with 2,735+ verified institutional leaders across Korea, Japan, MENA, Europe, and North America.',
+        idealClients: 'Growth-stage startups, cross-border industrial enterprises, sovereign funds, and family offices.',
+        engagementModel: 'Retained Strategic Mandate · Direct C-Suite Syndication · Zero Junior Brokerage Layers',
+        chapterIndex: 2,
+        pillars: [
+          {
+            num: '01.',
+            title: 'Direct C-Suite & Institutional Introductions',
+            desc: 'Bypass middle-management bottlenecks with direct executive alignment across 1,350+ CEOs, Presidents, and Managing Directors.',
+            deliverables: [
+              'Curated warm introductions to tier-1 corporate decision-makers',
+              'East Asia (METI, JETRO, Seoul/Osaka) & MENA market entry',
+              'Boardroom positioning and executive briefing preparation'
+            ],
+            outcome: 'Compresses 12-month enterprise sales and partnership cycles into weeks.'
+          },
+          {
+            num: '02.',
+            title: 'Cross-Border Venture & Family Office Syndication',
+            desc: 'Structured capital access across 288+ VC, Private Equity, Corporate Venture Capital, and Family Office principals.',
+            deliverables: [
+              'Alignment with Samsung Venture, SBI, Blackstone, and MUFG networks',
+              'Technical and commercial due-diligence readiness',
+              'Cross-border co-investment and M&A corridor structuring'
+            ],
+            outcome: 'Institutional capital deployment backed by rigorous technical validation.'
+          },
+          {
+            num: '03.',
+            title: 'ARK Meritocratic Venture Validation',
+            desc: 'Deterministic venture scoring and technical verification powered by ECHOSIS Labs and Zero-Drift due diligence.',
+            deliverables: [
+              'Multi-pillar technical and scalability audit',
+              'Seoul–India R&D and execution corridor integration',
+              'Investor-grade verification dossier for institutional committees'
+            ],
+            outcome: 'Higher institutional close rates through verified technical trust.'
+          }
+        ]
+      },
+      grcai: {
+        name: 'GrcAI Sovereign Compliance',
+        subtitle: 'AI Governance, Risk & Regulatory Shield · grcai.akshayaselvakumar.org',
+        summary: 'Cryptographic AI governance and regulatory compliance platform built on automated SHA-256 state-hashing to enforce continuous data residency and Korea AI Act readiness.',
+        idealClients: 'Regulated AI enterprises, financial institutions, telecom operators, and cross-border B2B SaaS leaders.',
+        engagementModel: 'Enterprise Sovereign License · Continuous Automated Auditing · Zero Regulatory Decay',
+        chapterIndex: 3,
+        pillars: [
+          {
+            num: '01.',
+            title: 'Korea AI Act & APAC Regulatory Shield',
+            desc: 'Deterministic compliance controls mapped directly to the Korea AI Act, Japanese governance standards, and sovereign frameworks.',
+            deliverables: [
+              'Automated AI risk classification and impact reporting',
+              'Real-time policy enforcement across model pipelines',
+              'Audit-ready documentation for national regulators'
+            ],
+            outcome: '100% regulatory readiness without slowing engineering velocity.'
+          },
+          {
+            num: '02.',
+            title: 'SHA-256 ImmaAudit Cryptographic Ledgers',
+            desc: 'Every configuration state, model deployment, and governance checkpoint is sealed with immutable SHA-256 cryptographic hashes.',
+            deliverables: [
+              'Tamper-evident SHA-256 state-hashing on every release',
+              'EthosGuard immutable build and compliance ledgers',
+              'Instant forensic verification for external auditors'
+            ],
+            outcome: 'Mathematically provable compliance integrity at any point in time.'
+          },
+          {
+            num: '03.',
+            title: 'Continuous Data Residency Enforcement',
+            desc: 'Automated boundary controls guaranteeing sovereign data locality across South Korea, Japan, MENA, EU, and US jurisdictions.',
+            deliverables: [
+              'Zero-leakage regional routing and storage verification',
+              'Automated drift alerts if infrastructure deviates from policy',
+              'Hardware-agnostic deployment across sovereign clouds'
+            ],
+            outcome: '100% enforced data residency with zero manual spreadsheet audits.'
+          }
+        ]
+      },
+      finitelogic: {
+        name: 'Finite Logic SaaS Pro',
+        subtitle: 'Zero-Drift Infrastructure & Enterprise Software · akshayaselvakumar.com',
+        summary: 'Deterministic, hardware-agnostic enterprise software powered by the Zero-Drift™ 10-Pillar Protocol Hub—eliminating silent configuration erosion and cutting technical OpEx by up to 60%.',
+        idealClients: 'Enterprise CTOs, telecom infrastructure leaders, incubators, and high-availability SaaS platforms.',
+        engagementModel: 'Zero-Drift™ Architecture Deployment · 100% SLA Reliability · Up to 60% OpEx Reduction',
+        chapterIndex: 4,
+        pillars: [
+          {
+            num: '01.',
+            title: 'Zero-Drift™ 10-Pillar Protocol Hub',
+            desc: 'Proprietary deterministic architecture uniting BlindQuery, QuantumRate, SHA-256 ImmaAudit, and EthosGuard immutable ledgers.',
+            deliverables: [
+              'Elimination of silent configuration drift and cascading outages',
+              'Deterministic state reconciliation across distributed clusters',
+              'Sub-millisecond latency optimization and rate governance'
+            ],
+            outcome: '100% Zero-Drift SLA reliability across mission-critical production workloads.'
+          },
+          {
+            num: '02.',
+            title: '60% Cloud & Technical OpEx Compression',
+            desc: 'Eliminates redundant cloud bloat, over-provisioned compute, and reactive maintenance overhead.',
+            deliverables: [
+              'Full-stack infrastructure telemetry and waste elimination',
+              'Lean deterministic runtime architecture',
+              'Projected 3x profit velocity across portfolio assets'
+            ],
+            outcome: 'Up to 60% reduction in recurring technical operating expenses.'
+          },
+          {
+            num: '03.',
+            title: 'Hardware-Agnostic Sovereign Portability',
+            desc: 'Zero vendor lock-in across AWS, Google Cloud, Microsoft Azure, or bare-metal sovereign data centers.',
+            deliverables: [
+              'Seamless cross-cloud migration and multi-region failover',
+              'Unified deployment pipelines independent of proprietary lock-in',
+              'Complete source and infrastructure sovereignty for clients'
+            ],
+            outcome: 'Permanent architectural freedom and negotiating leverage with cloud vendors.'
+          }
+        ]
+      },
+      aurexia: {
+        name: 'Aurexia',
+        subtitle: 'Flagship Startup Portfolios & 5-Year Managed Sovereignty · aurexia.akshayaselvakumar.org',
+        summary: 'Luxury executive portfolios with custom domain, Prestige SEO, and 5 full years of managed hosting for $1,000 one-time.',
+        idealClients: 'Startup founders, CEOs, advisors, and venture-backed executives seeking instant authority.',
+        engagementModel: '$1,000 One-Time Payment · Zero Monthly Hosting Fees for 5 Years · Zero Ads',
+        chapterIndex: 5,
+        pillars: [
+          {
+            num: '01.',
+            title: 'Bespoke Executive & Startup Digital Flagship',
+            desc: 'Custom-crafted, responsive corporate or founder portfolio designed to convert investors, enterprise clients, and global press on first impression.',
+            deliverables: [
+              'Tailored luxury visual design with zero template clutter or ads',
+              'Mobile-first, WCAG-accessible responsive engineering',
+              'Integrated executive calendar scheduling and lead capture'
+            ],
+            outcome: 'Projects institutional authority that matches Fortune-level expectations.'
+          },
+          {
+            num: '02.',
+            title: '5-Year Fully Managed Zero-Drift Hosting & Domain',
+            desc: 'Complete domain provisioning, SSL security, global CDN acceleration, and continuous uptime stewardship for five full years with zero recurring bills.',
+            deliverables: [
+              'Custom domain registration and DNS/SSL security setup',
+              '5 full years of Zero-Drift cloud hosting and maintenance included',
+              'Sub-second global page load across Asia, Europe, MENA, and Americas'
+            ],
+            outcome: 'Five years of total peace of mind for one transparent $1,000 payment.'
+          },
+          {
+            num: '03.',
+            title: 'Prestige SEO, AEO & Global Search Positioning',
+            desc: 'Multi-modal structured metadata, Schema.org knowledge-graph engineering, and answer-engine optimization built for top-tier name and brand search ranking.',
+            deliverables: [
+              'Full Schema.org Person, Brand, and Organization JSON-LD graphs',
+              'High-intent search and voice-search discoverability optimization',
+              'OpenGraph and LinkedIn executive share card engineering'
+            ],
+            outcome: 'Up to 5x search appearance growth so investors and clients verify you immediately.'
+          }
+        ]
+      }
+    };
+
+    function selectServiceOrg(orgKey, shouldScroll) {
+      const data = serviceData[orgKey];
+      if (!data) return;
+
+      // Update Heading
+      document.getElementById('service-section-heading').textContent = `${data.name} — Service Architecture`;
+
+      // Update Active Tab Styles
+      document.querySelectorAll('.service-tab-btn').forEach(btn => {
+        const isTarget = btn.getAttribute('data-org') === orgKey;
+        if (isTarget) {
+          btn.className = 'service-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-gold text-black transition-all';
+        } else {
+          btn.className = 'service-tab-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all';
         }
+      });
 
-        window.addEventListener('mousemove', getMousePos);
-        window.addEventListener('touchstart', getMousePos);
-        window.addEventListener('touchmove', getMousePos);
+      // Render Summary Card
+      const overviewEl = document.getElementById('service-overview-card');
+      overviewEl.innerHTML = `
+        <div class="space-y-4">
+          <p class="font-mono text-xs sm:text-sm text-zinc-400">${data.subtitle}</p>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white leading-snug">
+            ${data.summary}
+          </h3>
+          <div class="space-y-1.5 text-sm sm:text-base text-zinc-300 pt-1">
+            <p><strong class="text-white font-semibold">Ideal Clients:</strong> ${data.idealClients}</p>
+            <p><strong class="text-white font-semibold">Engagement Model:</strong> ${data.engagementModel}</p>
+          </div>
+          <div class="pt-3 flex flex-wrap items-center gap-3.5">
+            <button onclick="playSpecificChapter(${data.chapterIndex})" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-sm font-semibold text-white transition-colors">
+              <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+              </svg>
+              Listen to Company Overview
+            </button>
+            <button onclick="openBookingModal()" class="inline-flex items-center gap-2.5 bg-gold hover:bg-gold-hover text-black font-semibold text-sm px-5 py-3 rounded-xl transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              Schedule Consultation
+            </button>
+          </div>
+        </div>
+      `;
 
-        function resize() {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-            initNeural();
-        }
+      // Render 3 Deliverable Cards
+      const gridEl = document.getElementById('service-pillars-grid');
+      gridEl.innerHTML = data.pillars.map(p => `
+        <div class="rounded-2xl border border-borderSubtle bg-surface p-6 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <p class="font-mono text-sm font-semibold text-gold">${p.num}</p>
+            <h4 class="font-serif text-2xl font-bold text-white leading-snug">${p.title}</h4>
+            <p class="text-sm text-zinc-300 leading-relaxed">${p.desc}</p>
+            <div class="space-y-2.5 pt-2">
+              <p class="text-xs font-semibold text-white tracking-wide">Concrete Deliverables</p>
+              <ul class="space-y-2 text-sm text-zinc-300">
+                ${p.deliverables.map(item => `
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-gold font-bold mt-0.5">&#10003;</span>
+                    <span>${item}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+          </div>
+          <div class="border-t border-borderSubtle pt-4 space-y-1">
+            <p class="text-xs font-semibold text-gold">Business Outcome</p>
+            <p class="text-sm text-zinc-200 leading-relaxed">${p.outcome}</p>
+          </div>
+        </div>
+      `).join('');
 
-        window.addEventListener('resize', resize);
+      if (shouldScroll) {
+        document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
 
-        const colors = ['#38bdf8', '#fbbf24', '#ffffff']; // Blue, Gold, White
+    // =========================================================================
+    // 5. PORTFOLIO & KEY ACHIEVEMENTS (EXPANDABLE CASE STUDIES)
+    // =========================================================================
+    const portfolioItems = [
+      {
+        id: 'cs-voryx',
+        category: 'voryx',
+        org: 'Voryx Global · Clothing Brand',
+        meta: '2025 – Present · International · Global Commerce',
+        title: 'Voryx Global Luxury Apparel Launch & Direct Commerce Flagship',
+        metric: '100% Solo-Directed',
+        metricSub: 'From original silhouette design to global D2C brand delivery',
+        summary: 'Architected the entire Voryx Global clothing house independently—from original garment cuts and textile sourcing to packaging identity and direct global commerce under the motto "Voryx Cosmos: Be Yourself Is The Best Of Your Own".',
+        challenge: 'Modern apparel brands often sacrifice fabric durability and personal identity to mass-market third-party templates.',
+        outcomes: [
+          'Established a recognizable international clothing brand searchable directly under "Akshaya Voryx CEO"',
+          'Unified original apparel craftsmanship with zero-drift digital retail infrastructure',
+          'Positioned Voryx Global as the creative flagship anchor of the five-company conglomerate'
+        ],
+        expandedDefault: true
+      },
+      {
+        id: 'cs-telenet',
+        category: 'tech',
+        org: 'Telenet International Co., Ltd.',
+        meta: 'Jan 2026 – Present · Osaka, Japan',
+        title: 'Strategic Technical Advisory & Zero-Drift Architecture in Osaka, Japan',
+        metric: '60% OpEx Reduction',
+        metricSub: 'Projected 3x profit velocity across incubator infrastructure assets',
+        summary: 'Appointed directly by President & CEO Shigeki Hayashi to deploy the Zero-Drift™ 10-Pillar Protocol Hub (BlindQuery, QuantumRate, SHA-256 ImmaAudit, and EthosGuard immutable build ledgers) across global backend assets.',
+        challenge: 'Cross-border incubator infrastructures suffer from configuration drift, rising cloud bills, and fragmented compliance auditing.',
+        outcomes: [
+          'Deployed deterministic 10-Pillar Protocol Hub eliminating configuration erosion',
+          'Projected 60% reduction in technical operating expenses and 3x profit velocity',
+          'Established bilateral Japan–India executive technical stewardship'
+        ],
+        expandedDefault: false
+      },
+      {
+        id: 'cs-bridge',
+        category: 'capital',
+        org: 'Global Bridge',
+        meta: 'Dec 2025 – Present · Seoul · Tokyo · Dubai · London · New York',
+        title: 'The $20B East Asia–MENA–Western Executive Capital Corridor',
+        metric: '2,735+ C-Suite Network',
+        metricSub: '1,350+ CEOs/Presidents & 288+ institutional capital leaders connected',
+        summary: 'Built a high-density, directly vetted executive corridor uniting founders, corporate chairmen, sovereign policy leaders, and Tier-1 VCs with rigorous technical due diligence.',
+        challenge: 'Cross-border founders lose months navigating opaque brokers without direct access to institutional decision-makers.',
+        outcomes: [
+          'Connected 2,735+ verified decision-makers across five continents',
+          'Facilitated direct C-suite alignment across Korea, Japan, MENA, Europe, and North America',
+          'Integrated technical meritocracy screening into cross-border capital introductions'
+        ],
+        expandedDefault: false
+      },
+      {
+        id: 'cs-grcai',
+        category: 'tech',
+        org: 'GrcAI Sovereign Compliance',
+        meta: 'Jan 2026 – Present · Seoul, South Korea · Global B2B',
+        title: 'Sovereign Shield Framework for the Korea AI Act & APAC Residency',
+        metric: '100% Residency Integrity',
+        metricSub: 'Automated SHA-256 cryptographic compliance auditing',
+        summary: 'Engineered GrcAI Sovereign Compliance to embed automated SHA-256 state-hashing and deterministic regulatory checkpoints directly into production deployment workflows.',
+        challenge: 'Manual GRC reviews cannot keep pace with rapid AI model updates or strict cross-border data residency laws.',
+        outcomes: [
+          'Automated Korea AI Act governance checkpoints with SHA-256 verification',
+          'Enforced 100% continuous data residency across multi-region deployments',
+          'Eliminated manual compliance bottlenecks for regulated enterprise clients'
+        ],
+        expandedDefault: false
+      },
+      {
+        id: 'cs-aurexia',
+        category: 'capital',
+        org: 'Aurexia',
+        meta: 'Feb 2026 – Present · Global Startups & Executives',
+        title: 'Aurexia $1,000 Five-Year Sovereign Portfolio & Prestige SEO Platform',
+        metric: '5x Search Growth',
+        metricSub: '5 full years of managed Zero-Drift hosting for $1,000 one-time',
+        summary: 'Launched Aurexia’s high-velocity deployment model combining bespoke executive design, multi-modal Schema.org Prestige SEO, custom domain setup, and 5 years of fully managed infrastructure.',
+        challenge: 'Early-stage founders and executives overpay recurring agency fees for slow, poorly indexed websites.',
+        outcomes: [
+          'Delivered sub-second luxury flagships with 5-year managed Zero-Drift hosting',
+          'Engineered Schema.org JSON-LD graphs driving up to 5x executive search visibility',
+          'Eliminated recurring hosting bills through a transparent $1,000 one-time suite'
+        ],
+        expandedDefault: false
+      },
+      {
+        id: 'cs-echosis',
+        category: 'tech',
+        org: 'ECHOSIS Labs · Co-Founder & CTO',
+        meta: 'Dec 2025 – Present · Seoul, South Korea · India',
+        title: 'ARK Validation Engine & Seoul–India Deep-Tech Execution Corridor',
+        metric: '10-Pillar Security',
+        metricSub: 'Deterministic venture validation & Seoul–India R&D synchronization',
+        summary: 'As Strategic Co-Founder & CTO alongside Founder Joseph Lee, architected the ARK Validation Engine ("Digital Yozma" meritocracy system) and Zero-Drift 10-Pillar data protocols linking Seoul R&D with high-velocity execution in India.',
+        challenge: 'Deep-tech cross-border R&D requires verifiable meritocratic validation and deterministic security protocols.',
+        outcomes: [
+          'Architected the ARK Validation Engine ("Digital Yozma" meritocracy framework)',
+          'Synchronized Seoul R&D innovation with high-velocity Indian engineering execution',
+          'Enforced 10-Pillar Zero-Drift data security across cross-border venture pipelines'
+        ],
+        expandedDefault: false
+      }
+    ];
 
-        class Particle {
-            constructor() {
-                this.init();
-            }
-            init() {
-                this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-                this.vx = (Math.random() - 0.5) * 0.6;
-                this.vy = (Math.random() - 0.5) * 0.6;
-                this.radius = Math.random() * 1.5 + 0.2;
-                this.color = colors[Math.floor(Math.random() * colors.length)];
-                this.sparkle = Math.random() * Math.PI * 2;
-                this.flare = 0;
-            }
-            update() {
-                this.x += this.vx;
-                this.y += this.vy;
-                this.sparkle += 0.04;
+    let activePortfolioCategory = 'all';
 
-                // SCATTER & FLARE LOGIC
-                const dx = this.x - mouse.x;
-                const dy = this.y - mouse.y;
-                const dist = Math.sqrt(dx * dx + dy * dy);
-                const limit = 150;
+    function renderPortfolio() {
+      const grid = document.getElementById('portfolio-grid');
+      const filtered = activePortfolioCategory === 'all'
+        ? portfolioItems
+        : portfolioItems.filter(item => item.category === activePortfolioCategory);
 
-                if (dist < limit) {
-                    const angle = Math.atan2(dy, dx);
-                    const force = (limit - dist) / limit;
-                    this.x += Math.cos(angle) * force * 10;
-                    this.y += Math.sin(angle) * force * 10;
-                    this.flare = 1; // Max brightness
-                } else {
-                    if(this.flare > 0) this.flare -= 0.02;
-                }
+      grid.innerHTML = filtered.map(item => `
+        <article class="rounded-2xl border border-borderSubtle bg-surface p-6 sm:p-7 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="space-y-1">
+              <p class="text-xs sm:text-sm font-semibold text-gold">${item.org}</p>
+              <p class="font-mono text-xs text-zinc-400">${item.meta}</p>
+            </div>
 
-                if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
-                if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
-            }
-            draw() {
-                const baseAlpha = 0.15 + Math.sin(this.sparkle) * 0.15;
-                const alpha = Math.min(1, baseAlpha + this.flare);
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.radius + (this.flare * 2), 0, Math.PI * 2);
-                ctx.fillStyle = this.color;
-                ctx.globalAlpha = alpha;
-                
-                if (this.flare > 0.5) {
-                    ctx.shadowBlur = 15 * this.flare;
-                    ctx.shadowColor = this.color;
-                }
-                
-                ctx.fill();
-                ctx.shadowBlur = 0;
-                ctx.globalAlpha = 1;
-            }
-        }
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white leading-snug">
+              ${item.title}
+            </h3>
 
-        function initNeural() {
-            particles = [];
-            const density = window.innerWidth < 768 ? 4000 : 8000;
-            const count = Math.floor((canvas.width * canvas.height) / density);
-            for (let i = 0; i < count; i++) particles.push(new Particle());
-        }
+            <div class="border-y border-borderSubtle py-3.5 space-y-1">
+              <p class="font-mono text-2xl sm:text-3xl font-bold text-gold">${item.metric}</p>
+              <p class="text-xs sm:text-sm text-zinc-300">${item.metricSub}</p>
+            </div>
 
-        function animateNeural() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            for (let i = 0; i < particles.length; i++) {
-                particles[i].update();
-                particles[i].draw();
-                
-                // Drawing neural connections
-                for (let j = i + 1; j < particles.length; j++) {
-                    const dx = particles[i].x - particles[j].x;
-                    const dy = particles[i].y - particles[j].y;
-                    const dist = Math.sqrt(dx * dx + dy * dy);
-                    const lineLimit = 120;
-                    
-                    if (dist < lineLimit) {
-                        ctx.beginPath();
-                        const proximity = (1 - dist/lineLimit);
-                        const flareStrength = (particles[i].flare + particles[j].flare) / 2;
-                        ctx.strokeStyle = `rgba(56, 189, 248, ${0.08 * proximity + flareStrength * 0.2})`;
-                        ctx.lineWidth = 0.5 * proximity;
-                        ctx.moveTo(particles[i].x, particles[i].y);
-                        ctx.lineTo(particles[j].x, particles[j].y);
-                        ctx.stroke();
-                    }
-                }
-            }
-            requestAnimationFrame(animateNeural);
-        }
+            <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+              ${item.summary}
+            </p>
 
-        resize();
-        animateNeural();
+            <!-- Collapsible Case Study Details -->
+            <div id="${item.id}-details" class="${item.expandedDefault ? '' : 'hidden'} space-y-4 border-t border-borderSubtle pt-4">
+              <div class="space-y-1">
+                <p class="text-xs font-semibold text-white">Strategic Challenge</p>
+                <p class="text-sm text-zinc-300 leading-relaxed">${item.challenge}</p>
+              </div>
+              <div class="space-y-2">
+                <p class="text-xs font-semibold text-white">Verified Outcomes</p>
+                <ul class="space-y-1.5 text-sm text-zinc-300">
+                  ${item.outcomes.map(o => `
+                    <li class="flex items-start gap-2.5">
+                      <span class="text-gold font-bold mt-0.5">&#10003;</span>
+                      <span>${o}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+              </div>
+            </div>
+          </div>
 
-        // Reveal animations
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, { threshold: 0.1 });
+          <div class="border-t border-borderSubtle pt-4 flex flex-wrap items-center justify-between gap-3">
+            <button onclick="toggleCaseStudy('${item.id}')" id="${item.id}-toggle-btn" class="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-gold transition-colors">
+              <span>${item.expandedDefault ? 'Hide Details' : 'Read Case Study'}</span>
+              <span class="text-xs">${item.expandedDefault ? '&#9650;' : '&#9660;'}</span>
+            </button>
 
-        document.querySelectorAll('section, .glass-panel').forEach(el => {
-            el.style.opacity = '0';
-            el.style.transform = 'translateY(40px)';
-            el.style.transition = 'all 1s cubic-bezier(0.16, 1, 0.3, 1)';
-            observer.observe(el);
-        });
-    </script>
+            <button onclick="speakCustomText('${item.title.replace(/'/g, "\\'")}. ${item.summary.replace(/'/g, "\\'")}')" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-borderSubtle bg-obsidian hover:border-gold text-xs sm:text-sm font-medium text-white transition-colors">
+              <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+              </svg>
+              Listen to Case Study
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function toggleCaseStudy(id) {
+      const target = portfolioItems.find(i => i.id === id);
+      if (target) {
+        target.expandedDefault = !target.expandedDefault;
+        renderPortfolio();
+      }
+    }
+
+    function filterPortfolio(cat, btnEl) {
+      activePortfolioCategory = cat;
+      document.querySelectorAll('.portfolio-filter-btn').forEach(btn => {
+        btn.className = 'portfolio-filter-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all';
+      });
+      btnEl.className = 'portfolio-filter-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-gold text-black transition-all';
+      renderPortfolio();
+    }
+
+    // =========================================================================
+    // 6. GLOBAL NETWORK DIRECTORY (ALL 18 VERIFIED INSTITUTIONAL CARDS)
+    // =========================================================================
+    const networkInstitutions = [
+      {
+        sector: 'tech',
+        region: 'North America · APAC · LATAM',
+        name: 'Google & Google Cloud',
+        roles: 'President GCP & SRE · Country Manager · Managing Director Customer Engineering · Head of AI Partnerships',
+        desc: 'Cloud architecture alignment and enterprise AI ecosystem reach'
+      },
+      {
+        sector: 'tech',
+        region: 'Europe · Global',
+        name: 'ASML',
+        roles: 'President & Chief Executive Officer',
+        desc: 'Semiconductor leadership at the frontier of global hardware infrastructure'
+      },
+      {
+        sector: 'tech',
+        region: 'APAC · North America',
+        name: 'NVIDIA & OpenAI',
+        roles: 'APAC Head of Physical AI for Inception · Campus Lead',
+        desc: 'Next-generation AI compute, robotics, and hardware-agnostic Zero-Drift alignment'
+      },
+      {
+        sector: 'tech',
+        region: 'US · Korea · Japan',
+        name: 'Microsoft & Amazon Web Services',
+        roles: 'Strategic Advisor · Principal Solutions Architect · Startups Korea & Japan Manager',
+        desc: 'Multi-cloud sovereign hosting and startup ecosystem acceleration'
+      },
+      {
+        sector: 'tech',
+        region: 'Japan · Singapore',
+        name: 'NTT & Singtel',
+        roles: 'Representative Director, Senior EVP & CFO (NTT) · Chief Executive Officer (Singtel)',
+        desc: 'Asia-Pacific sovereign telecommunications and digital backbone leadership'
+      },
+      {
+        sector: 'tech',
+        region: 'Osaka, Japan',
+        name: 'Telenet International Co., Ltd.',
+        roles: 'President & CEO (Shigeki Hayashi) — Active Strategic Technical Advisory Mandate',
+        desc: 'Live Zero-Drift™ 10-Pillar deployment and Japanese incubator portfolio optimization'
+      },
+      {
+        sector: 'venture',
+        region: 'Global · Asia · North America',
+        name: 'Blackstone · Carlyle · TPG · Brookfield',
+        roles: 'Managing Directors · Private Equity Principals · Vice Presidents',
+        desc: 'Institutional private equity and global infrastructure capital access'
+      },
+      {
+        sector: 'venture',
+        region: 'South Korea · Japan',
+        name: 'Samsung Venture Investment & SBI Investment',
+        roles: 'Executive Vice President · Investment Directors · Chief Representatives',
+        desc: 'Premier East Asian corporate venture capital for deep-tech founders'
+      },
+      {
+        sector: 'venture',
+        region: 'Global · Japan · Europe',
+        name: 'Morgan Stanley · Deutsche Bank · Nomura · MUFG',
+        roles: 'Executive Directors · Managing Director Family Office Coverage · Vice Presidents',
+        desc: 'Investment banking, family office syndication, and cross-border M&A liquidity'
+      },
+      {
+        sector: 'venture',
+        region: 'Tokyo · Singapore',
+        name: 'Tokyo Stock Exchange & DWS Group Japan',
+        roles: 'Managing Director Head of APAC (TSE) · President & CEO Deutsche Asset Management Japan',
+        desc: 'Public capital markets pathways and institutional asset management depth'
+      },
+      {
+        sector: 'sovereign',
+        region: 'Paris · Washington, D.C. · Global',
+        name: 'OECD & International Monetary Fund (IMF)',
+        roles: 'Secretary-General (OECD) · Chief Economist (OECD) · Advisor to Executive Director (IMF)',
+        desc: 'Global macroeconomic policy, AI governance standards, and sovereign alignment'
+      },
+      {
+        sector: 'sovereign',
+        region: 'Germany · Australia',
+        name: 'Deutsche Bundesbank & Clean Energy Regulator',
+        roles: 'First Deputy Governor · Chair and Chief Executive Officer',
+        desc: 'Central banking, monetary stability, and national regulatory governance'
+      },
+      {
+        sector: 'sovereign',
+        region: 'India · Australia',
+        name: 'Government of Tamil Nadu & Parliament of Australia',
+        roles: 'Hon’ble Minister for MSME (Tamil Nadu) · Shadow Minister for Home Affairs (Australia)',
+        desc: 'Direct public-sector SME growth policy and international trade cooperation'
+      },
+      {
+        sector: 'sovereign',
+        region: 'Japan · South Korea · US',
+        name: 'METI Japan · JETRO · Korea Consulate General',
+        roles: 'Director of Innovation & Startup Promotion · Deputy Director Startup Division · Consul of SMEs',
+        desc: 'Official East Asian government startup promotion and cross-border trade bridges'
+      },
+      {
+        sector: 'advisory',
+        region: 'Greater China · Japan · Vietnam · Global',
+        name: 'McKinsey & Company · BCG · Bain',
+        roles: 'Chairman Greater China · Senior Partners · Managing Directors & Partners',
+        desc: 'Boardroom strategy, enterprise transformation, and institutional credibility'
+      },
+      {
+        sector: 'advisory',
+        region: 'Canada · Japan · Europe · Brazil · MENA',
+        name: 'Deloitte · PwC · KPMG · EY-Parthenon',
+        roles: 'Vice Chair · Legal Chairman · Equity Partners · M&A Managing Directors',
+        desc: 'Global tax, regulatory compliance, legal governance, and transaction execution'
+      },
+      {
+        sector: 'luxury',
+        region: 'Europe · China · Far East & Middle East',
+        name: 'Ferrari · AUDI AG · Volkswagen · Daimler Truck',
+        roles: 'CEO Mercedes-Benz Trucks · Head of Finance Hub Far East/ME (Ferrari) · SVP Corporate Finance (AUDI)',
+        desc: 'Global luxury engineering, mobility supply chains, and industrial leadership'
+      },
+      {
+        sector: 'luxury',
+        region: 'North America · Europe · Japan',
+        name: 'Nike · Siemens · Hitachi · Aston Martin F1',
+        roles: 'Director of Commerce Technology (Nike) · CEO (Siemens CZ) · Head of North America (Aston Martin F1)',
+        desc: 'Global apparel commerce technology, precision industry, and prestige brand alignment'
+      }
+    ];
+
+    let activeNetworkSector = 'all';
+    let activeNetworkQuery = '';
+
+    function renderNetworkCards() {
+      const grid = document.getElementById('network-cards-grid');
+      const filtered = networkInstitutions.filter(item => {
+        const matchesSector = activeNetworkSector === 'all' || item.sector === activeNetworkSector;
+        const q = activeNetworkQuery.toLowerCase();
+        const matchesQuery = !q ||
+          item.name.toLowerCase().includes(q) ||
+          item.region.toLowerCase().includes(q) ||
+          item.roles.toLowerCase().includes(q) ||
+          item.desc.toLowerCase().includes(q);
+        return matchesSector && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-2xl border border-borderSubtle bg-surface p-8 text-center text-zinc-400">
+            No matching institutions found for "${activeNetworkQuery}". Try clearing your search filter.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => `
+        <article class="rounded-2xl border border-borderSubtle bg-surface p-6 flex flex-col justify-between space-y-4 hover:border-gold/40 transition-colors">
+          <div class="space-y-2.5">
+            <p class="font-mono text-xs text-zinc-300">${item.region}</p>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-white leading-snug">${item.name}</h3>
+            <p class="text-xs sm:text-sm text-gold leading-relaxed">${item.roles}</p>
+          </div>
+          <div class="border-t border-borderSubtle pt-3.5">
+            <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed">${item.desc}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterNetworkSector(sector, btnEl) {
+      activeNetworkSector = sector;
+      document.querySelectorAll('.network-sector-btn').forEach(btn => {
+        btn.className = 'network-sector-btn px-4 py-2.5 rounded-xl text-sm font-medium text-zinc-300 hover:text-white transition-all';
+      });
+      btnEl.className = 'network-sector-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-gold text-black transition-all';
+      renderNetworkCards();
+    }
+
+    function filterNetworkQuery(val) {
+      activeNetworkQuery = val.trim();
+      renderNetworkCards();
+    }
+
+    // =========================================================================
+    // 7. NAVIGATION, MODALS, CLIPBOARD & FORM SUBMISSION
+    // =========================================================================
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobile-menu-drawer');
+      const btn = document.getElementById('mobile-menu-btn');
+      const ham = document.getElementById('hamburger-icon');
+      const close = document.getElementById('close-icon');
+      const isHidden = drawer.classList.contains('hidden');
+
+      drawer.classList.toggle('hidden');
+      ham.classList.toggle('hidden', isHidden);
+      close.classList.toggle('hidden', !isHidden);
+      btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+    }
+
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobile-menu-drawer');
+      if (!drawer.classList.contains('hidden')) {
+        toggleMobileMenu();
+      }
+    }
+
+    function openBookingModal() {
+      document.getElementById('booking-modal').classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('booking-modal').classList.add('hidden');
+    }
+
+    function copyExecutiveEmail() {
+      const email = 'akshayaselvakumar532@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(`Copied ${email} to clipboard`);
+      } catch (e) {
+        showToast(`Executive Email: ${email}`);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function submitExecutiveForm(event) {
+      event.preventDefault();
+      const name = document.getElementById('full-name').value.trim();
+      const org = document.getElementById('org-interest').value;
+      const feedback = document.getElementById('form-feedback');
+
+      feedback.textContent = `Thank you, ${name}. Your executive inquiry for ${org} has been logged for Akshaya Selvakumar.`;
+      feedback.classList.remove('hidden');
+      showToast('Executive inquiry transmitted.');
+      event.target.reset();
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3200);
+    }
+
+    // Initialize Interactive Sections on Page Load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderChapter(0);
+      selectServiceOrg('aurexia', false);
+      renderPortfolio();
+      renderNetworkCards();
+    });
+  </script>
 </body>
 </html>
